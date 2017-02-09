@@ -48,7 +48,7 @@ This application runs several examples using the libccv library.
 
 # Quirc  
 
-Quirc is a library for extracting and decoding QR codes from images. It is fast enough to be used with real time video.  
+Quirc is a library for extracting and decoding QR codes from images. It is fast enough to be used with real time video.  s
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/Quirc)  
 
@@ -59,5 +59,3 @@ This application runs several examples using the Quirc library.
 [See a demo video here](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/)
 
 [Read more](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples)  
-  
-[[images/opticalFlow.png]]
