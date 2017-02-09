@@ -31,7 +31,7 @@ This example is a basic test. The image contains a unique QR code, without margi
 Files required:  
 - File: /mnt/sdcard/QuircTest/TestQR.png  
 The image size is 150 x 150 px.    
-![test1](https://github.com/PruebasVisilab/limon/blob/master/img/test1.png)  
+[[images//test1.png]]  
   
 In this example, the output is:  
   
@@ -50,7 +50,7 @@ Files required:
 - File: /mnt/sdcard/QuircTest/TestTex.png  
 The image size is 490 x 490 px. 
   
- ![test2](https://github.com/PruebasVisilab/limon/blob/master/img/test2.png)  
+ [[images/test2.png]]  
   
 The output of the Test 2 is:  
   
@@ -65,7 +65,7 @@ Just as Test 1, in Test 3 we will use an image without margins and its content w
   
 Files required:   
 - File: /mnt/sdcard/QuircTest/Test500x500.png   
-![test3](https://github.com/PruebasVisilab/limon/blob/master/img/test3.png)  
+[[images/test3.png]]  
   
 The output is:  
   
@@ -80,7 +80,7 @@ The previous tests used images without rotation. Therefore, the main purpose is 
   
 Files required:  
 - File: /mnt/sdcard/QuircTest/TestRotated.png  
-![test4](https://github.com/PruebasVisilab/limon/blob/master/img/test4.png)  
+[[images/test4.png]]  
   
 The output of Test 4 is:  
   
@@ -96,7 +96,7 @@ Test 5 is an expansion of Test 4. Once again, the QR Code is rotated, but in Tes
 Files required:  
 - File: /mnt/sdcard/QuircTest/TestRotatedError.png  
 The image size is 225 x 225 px.  
-![test5](https://github.com/PruebasVisilab/limon/blob/master/img/test5.png)  
+[[images/test5.png]]  
   
 The output is:  
   
@@ -114,7 +114,7 @@ In this test, the QR Code will be red. The main objective is to check if Quirc l
 Files required:  
 - File: /mnt/sdcard/QuircTest/TestRedCode.png  
   
-![test6](https://github.com/PruebasVisilab/limon/blob/master/img/test6.png)  
+[[images/test6.png]]  
   
 The output is:  
   
@@ -131,7 +131,7 @@ Files required:
 - File: /mnt/sdcard/QuircTest/TestTwoQR.png  
 The image size is 400 x 300 px.  
   
-![test7](https://github.com/PruebasVisilab/limon/blob/master/img/test7.png)  
+![[images/test7.png]]  
   
 The output of Test 7 is:  
   
