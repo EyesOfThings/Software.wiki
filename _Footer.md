@@ -1,1 +1,0 @@
-[Website](http://eyesofthings.eu) | [Twitter](https://twitter.com/EyesOfThings) | [Linkedin](https://es.linkedin.com/in/EyesOfThings) | [Flickr](https://www.flickr.com/photos/132007111@N03/collections) | [Slideshare](http://www.slideshare.net/EyesOfThings)
