@@ -1,12 +1,12 @@
 # Index
 
-1. [Introduction](https://github.com/PruebasVisilab/limon/wiki/OpenCV#introduction)    
-1. [OpenCV in the cloud](https://github.com/PruebasVisilab/limon/wiki/OpenCV#opencv-in-the-cloud)   
-   1. [Pythoanywhere configuration](https://github.com/PruebasVisilab/limon/wiki/OpenCV#pythonanywhere-configuration)  
-   1. [Creating your own server](https://github.com/PruebasVisilab/limon/wiki/OpenCV#creating-your-own-server) 
-1. [Limitations](https://github.com/PruebasVisilab/limon/wiki/OpenCV#limitations)  
-1. [Dependencies](https://github.com/PruebasVisilab/limon/wiki/OpenCV#dependencies)  
-1. [Licensing](https://github.com/PruebasVisilab/limon/wiki/OpenCV#licensing)  
+1. [Introduction](https://github.com/EyesOfThings/Software/wiki/OpenCV#introduction)    
+1. [OpenCV in the cloud](https://github.com/EyesOfThings/Software/wiki/OpenCV#opencv-in-the-cloud)   
+   1. [Pythoanywhere configuration](https://github.com/EyesOfThings/Software/wiki/OpenCV#pythonanywhere-configuration)  
+   1. [Creating your own server](https://github.com/EyesOfThings/Software/wiki/OpenCV#creating-your-own-server) 
+1. [Limitations](https://github.com/EyesOfThings/Software/wiki/OpenCV#limitations)  
+1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/OpenCV#dependencies)  
+1. [Licensing](https://github.com/EyesOfThings/Software/wiki/OpenCV#licensing)  
   
 # Introduction  
   
