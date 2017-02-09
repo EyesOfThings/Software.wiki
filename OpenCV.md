@@ -34,12 +34,12 @@ In order to configure the Pythonanywhere server, the following steps should be f
    
 1. Register for a free account in PythonAnywhere.com  
 1. Once you have registered and logged in, go to the **Web** tab, and **Add a new web app**   
-![pe1](https://github.com/PruebasVisilab/limon/blob/master/img/pythonanywhere1.jpg)   
+[[images/pythonanywhere1.jpg]]    
 1. Select web2py as your python framework.    
-![pe2](https://github.com/PruebasVisilab/limon/blob/master/img/pythonanywhere2.jpg)   
+[[images/pythonanywhere2.jpg]]   
 1. Select an admin password for web2py. Note that this is a web2py admin password, and it is different from your PythonAnywhere.com password.  
 1. Open a new tab, and go to web2py admin interface located at: https://username.pythonanywhere.com/admin/default/index    
-![pe3](https://github.com/PruebasVisilab/limon/blob/master/img/pythonanywhere3.jpg)  
+[[images/pythonanywhere3.jpg]]    
 1. You should see your application folder under the **Files** tab on PythonAnywhere when you go down the directory structure home/**username**/web2py/**appname**  
 1. **To add OpenCV code to the web2py open** the following code: home/**username**/web2py/applications/**appname**/controllers/default.py and add new functions there. For testing, the following functions which use OpenCV to obtain the dimensions of the image have been developed. The program can receive a URL with the image and an image embedded in the HTTP request:  
   
