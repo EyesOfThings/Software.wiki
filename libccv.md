@@ -1,9 +1,9 @@
 # Index
 
-1. [Introduction](https://github.com/PruebasVisilab/limon/wiki/libccv#introduction)  
-1. [Limitations](https://github.com/PruebasVisilab/limon/wiki/libccv#limitations)  
-1. [Dependencies](https://github.com/PruebasVisilab/limon/wiki/libccv#dependencies) 
-1. [Licensing](https://github.com/PruebasVisilab/limon/wiki/libccv#licensing)  
+1. [Introduction](https://github.com/EyesOfThings/Software/wiki/libccv#introduction)  
+1. [Limitations](https://github.com/EyesOfThings/Software/wiki/libccv#limitations)  
+1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/libccv#dependencies) 
+1. [Licensing](https://github.com/EyesOfThings/Software/wiki/libccv#licensing)  
   
 # Introduction  
   
