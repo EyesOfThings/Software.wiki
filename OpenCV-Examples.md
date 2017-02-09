@@ -148,7 +148,7 @@ The following examples of the MvCV library of the MDK have been implemented usin
 1. testHwMedian  
   
 The computational time in seconds used for the OpenCV version VS the MvCv version can be shown in the following graph:  
-  ![benchmark](https://github.com/PruebasVisilab/limon/blob/master/img/benchmarks_MDKvsOpenCV.png)  
+  [[images/benchmarks_MDKvsOpenCV.png]]  
   
 # Optical flow example  
   
@@ -171,10 +171,8 @@ points are passed as previous points.
   
 This example takes around 2 seconds to calculate the initial points, and 0.35 seconds for each new picture in the included picture example. Changing the parameters and depending on the configuration necessary for its application, these values can be reduced up to 1 second for the initial point calculation and 0.09 seconds per each new image.  
   
-<p align="center">
-  <img src="https://github.com/PruebasVisilab/limon/blob/master/img/opticalFlow.png" alt="opticalFlow" />
-</p>  
-  
+[[images/opticalFlow.png]]
+
 ## Demo videos  
   
 [See a demo video of LK optical flow here](https://www.flickr.com/photos/132007111@N03/25531774040/in/album-72157663571622754/)
