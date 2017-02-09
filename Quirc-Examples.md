@@ -1,16 +1,16 @@
 # Index
 
-1. [Introduction](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples#introduction)
-1. [Examples and expected output](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples#examples-and-expected-output)
-   1. [Test 1](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples#test-1)  
-   1. [Test 2](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples#test-2)  
-   1. [Test 3](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples#test-3)  
-   1. [Test 4](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples#test-4)  
-   1. [Test 5](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples#test-5)  
-   1. [Test 6](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples#test-6)  
-   1. [Test 7](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples#test-7)  
-   1. [Test 8](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples#test-8)  
-1. [Benchmark](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples#benchmark)  
+1. [Introduction](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#introduction)
+1. [Examples and expected output](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#examples-and-expected-output)
+   1. [Test 1](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#test-1)  
+   1. [Test 2](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#test-2)  
+   1. [Test 3](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#test-3)  
+   1. [Test 4](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#test-4)  
+   1. [Test 5](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#test-5)  
+   1. [Test 6](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#test-6)  
+   1. [Test 7](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#test-7)  
+   1. [Test 8](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#test-8)  
+1. [Benchmark](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#benchmark)  
   
 # Introduction  
   
