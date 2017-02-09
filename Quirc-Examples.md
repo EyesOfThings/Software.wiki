@@ -31,7 +31,7 @@ This example is a basic test. The image contains a unique QR code, without margi
 Files required:  
 - File: /mnt/sdcard/QuircTest/TestQR.png  
 The image size is 150 x 150 px.    
-[[images//test1.png]]  
+[[images/test1.png]]  
   
 In this example, the output is:  
   
