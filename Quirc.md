@@ -1,9 +1,9 @@
 # Index
 
-1. [Introduction](https://github.com/PruebasVisilab/limon/wiki/Quirc#introduction)  
-1. [Limitations](https://github.com/PruebasVisilab/limon/wiki/Quirc#limitations)  
-1. [Dependencies](https://github.com/PruebasVisilab/limon/wiki/Quirc#dependencies)  
-1. [Licensing](https://github.com/PruebasVisilab/limon/wiki/Quirc#licensing)  
+1. [Introduction](https://github.com/EyesOfThings/Software/wiki/Quirc#introduction)  
+1. [Limitations](https://github.com/EyesOfThings/Software/wiki/Quirc#limitations)  
+1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/Quirc#dependencies)  
+1. [Licensing](https://github.com/EyesOfThings/Software/wiki/Quirc#licensing)  
   
 # Introduction  
   
