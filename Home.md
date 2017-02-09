@@ -59,3 +59,5 @@ This application runs several examples using the Quirc library.
 [See a demo video here](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/)
 
 [Read more](https://github.com/PruebasVisilab/limon/wiki/Quirc-Examples)  
+  
+[[images/opticalFlow.png]]
