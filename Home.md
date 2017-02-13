@@ -96,7 +96,7 @@ This application runs several tests using the SDCardIO library.
   
 # cblas  
   
-Doing it...
+Searching cepi...
 
 
 
