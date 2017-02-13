@@ -183,5 +183,5 @@ This example takes around 2 seconds to calculate the initial points, and 0.35 se
 # Dependencies  
 - Crypto  
 - SDCardIO  
-- libccv  
+- OpenCV  
      
