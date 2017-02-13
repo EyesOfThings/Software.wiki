@@ -9,7 +9,7 @@
    - [OpenCV iterative version](https://github.com/EyesOfThings/Software/wiki/OpenCV-Examples#opencv-iterative-version)
    - [Example's explanation](https://github.com/EyesOfThings/Software/wiki/OpenCV-Examples#examples-explanation)
    - [Demo videos](https://github.com/EyesOfThings/Software/wiki/OpenCV-Examples#demo-videos)  
-1. [Dependencies]()
+1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/OpenCV-Examples#dependencies)
   
 # Introduction
   
