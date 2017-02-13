@@ -11,7 +11,7 @@
    - [Test 7](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#test-7)  
    - [Test 8](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#test-8)  
 1. [Benchmark](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#benchmark)  
-1. [Dependencies]()
+1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#dependencies)
   
 # Introduction  
   
