@@ -2,13 +2,24 @@
   
 1. [Overview](https://github.com/EyesOfThings/Software/wiki#overview)  
 1. [OpenCV](https://github.com/EyesOfThings/Software/wiki#opencv) 
-   1. [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
+   - [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
   
 1. [libccv](https://github.com/EyesOfThings/Software/wiki#libccv)   
-   1. [libccv Examples](https://github.com/EyesOfThings/Software/wiki#libccv-examples)  
+   - [libccv Examples](https://github.com/EyesOfThings/Software/wiki#libccv-examples)  
 
 1. [Quirc](https://github.com/EyesOfThings/Software/wiki#quirc)   
-   1. [Quirc Example](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
+   - [Quirc Example](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
+   
+1. [Crypto]()  
+   - [crypto unittests]()  
+  
+1. [SDCardIO]()  
+   - [sdcard unittests]()  
+  
+1. [cblas]()  
+1. [embUnit]()  
+1. [libpng]()  
+1. [zlib]()  
   
 # Overview  
   
@@ -48,7 +59,7 @@ This application runs several examples using the libccv library.
 
 # Quirc  
 
-Quirc is a library for extracting and decoding QR codes from images. It is fast enough to be used with real time video.  s
+Quirc is a library for extracting and decoding QR codes from images. It is fast enough to be used with real time video. 
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/Quirc)  
 
@@ -59,3 +70,21 @@ This application runs several examples using the Quirc library.
 [See a demo video here](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/)
 
 [Read more](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples)  
+  
+# Crypto  
+  
+Crypto is a library for file system encryption. It uses the symmetric key block cipher algorithm "Advanced Encryption Standard" (AES) with the Counter Mode (CTR) in order to provide data confidentiality.  
+
+It is used in:  
+- OpenCV Examples
+- libccv Examples  
+  
+## crypto unittests  
+  
+  
+# SDCardIO
+
+SDCardIO is a library 
+  
+ 
+  
