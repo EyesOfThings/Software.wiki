@@ -10,12 +10,12 @@
 1. [Quirc](https://github.com/EyesOfThings/Software/wiki#quirc)   
    - [Quirc Example](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
    
-1. [Crypto]()   
+1. [Crypto](https://github.com/EyesOfThings/Software/wiki#crypto)   
   
-1. [SDCardIO]()  
-   - [sdcard unittests]()  
+1. [SDCardIO](https://github.com/EyesOfThings/Software/wiki#sdcardio)  
+   - [sdcard unittests](https://github.com/EyesOfThings/Software/wiki#sdcard-unittests)  
   
-1. [cblas]()  
+1. [cblas](https://github.com/EyesOfThings/Software/wiki#cblas)  
   
 1. [embUnit]()  
   
