@@ -3,7 +3,7 @@
 1. [Introduction](https://github.com/EyesOfThings/Software/wiki/libccv-Examples#introduction)  
 1. [List of examples](https://github.com/EyesOfThings/Software/wiki/libccv-Examples#list-of-examples)  
 1. [Expected output](https://github.com/EyesOfThings/Software/wiki/libccv-Examples#expected-output)  
-1. [Dependencies]()  
+1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/libccv-Examples#dependencies)  
   
 # Introduction  
   
