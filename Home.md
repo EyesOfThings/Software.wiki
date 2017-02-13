@@ -10,8 +10,7 @@
 1. [Quirc](https://github.com/EyesOfThings/Software/wiki#quirc)   
    - [Quirc Example](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
    
-1. [Crypto]()  
-   - [crypto unittests]()  
+1. [Crypto]()   
   
 1. [SDCardIO]()  
    - [sdcard unittests]()  
@@ -81,13 +80,26 @@ Crypto is a library for file system encryption. It uses the symmetric key block 
 It is used in:  
 - OpenCV Examples
 - libccv Examples  
+   
+# SDCardIO  
   
-## crypto unittests  
+SDCardIO is a library for file system management. It is use to develop applications that interact with a Secure Digital Card (SDCard).  
   
+It is used in:  
+- OpenCV Examples  
+- libccv Examples  
+- Quirc Examples  
   
-# SDCardIO
+## sdcard unittests  
+  
+This application runs several tests using the SDCardIO library.  
+  
+# cblas  
+  
+Doing it...
 
-SDCardIO is a library 
+
+
   
  
   
