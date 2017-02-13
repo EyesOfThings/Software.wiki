@@ -11,6 +11,7 @@
    - [Test 7](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#test-7)  
    - [Test 8](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#test-8)  
 1. [Benchmark](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples#benchmark)  
+1. [Dependencies]()
   
 # Introduction  
   
@@ -166,35 +167,8 @@ From these times, we can draw the following conclusions:
 1. The higher image size, the higher time.  
 1. The higher number of QR codes, the higher time to decode QR code.  
   
-
+# Dependencies  
+- SDCardIO  
+- libpng  
+- Quirc  
   
-
-
-
-
-
-
-
-  
-
- 
-  
-
-
-  
-
-
-
-
-
-  
-  
-
-
-
-
-
-
-
-  
-
