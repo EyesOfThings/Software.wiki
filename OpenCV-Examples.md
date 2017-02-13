@@ -9,6 +9,7 @@
    - [OpenCV iterative version](https://github.com/EyesOfThings/Software/wiki/OpenCV-Examples#opencv-iterative-version)
    - [Example's explanation](https://github.com/EyesOfThings/Software/wiki/OpenCV-Examples#examples-explanation)
    - [Demo videos](https://github.com/EyesOfThings/Software/wiki/OpenCV-Examples#demo-videos)  
+1. [Dependencies]()
   
 # Introduction
   
@@ -178,10 +179,9 @@ This example takes around 2 seconds to calculate the initial points, and 0.35 se
 [See a demo video of LK optical flow here](https://www.flickr.com/photos/132007111@N03/25531774040/in/album-72157663571622754/)
   
 [See a demo video of LK optical flow (optimized) here](https://www.flickr.com/photos/132007111@N03/25812548386/in/album-72157663571622754/)
-
   
-
-
-
-
-       
+# Dependencies  
+- Crypto  
+- SDCardIO  
+- libccv  
+     
