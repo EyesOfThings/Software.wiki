@@ -101,10 +101,42 @@ This application runs several tests using the SDCardIO library.
   
 # cblas  
   
-Searching cepi...
-
-
-
+cblas is a combination of CBLAS and CLAPACK libraries adapted to Myriad 2.  
   
- 
+It is used in:  
+- libccv     
+  
+[Read more on cblas/README.md](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/libs/leon/cblas/README.md)  
+  
+# embUnit  
+  
+Embedded Unit is unit testing framework for Embedded C System.  
+  
+It is used in:  
+- crypto unittests  
+- sdcard unittests  
+  
+[Read more on embUnit/readme_en.txt](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/libs/leon/embUnit/readme_en.txt)  
+  
+# libpng  
+  
+libpng is the official PNG reference library adapted to Myriad 2. It supports almost all PNG features, is extensible, and has been extensively tested for over 20 years.  
+  
+It is used in:  
+- OpenCV   
+- libccv  
+- Quirc examples  
+  
+[Read more on libpng/README.md](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/libs/leon/libpng/README.md)  
+  
+# zlib  
+  
+zlib is a general purpose data compression library adapted to Myriad 2. All the code is thread safe.  The data format used by the zlib library is described by RFCs (Request for Comments) 1950 to 1952.  
+  
+It is used in:  
+- OpenCV   
+- libccv  
+- libpng  
+  
+[Read more on zlib/README.md](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/libs/leon/zlib/README.md)  
   
