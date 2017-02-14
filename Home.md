@@ -1,28 +1,25 @@
 # Index
   
 1. [Overview](https://github.com/EyesOfThings/Software/wiki#overview)  
-1. [OpenCV](https://github.com/EyesOfThings/Software/wiki#opencv) 
+1. [Libraries]()  
+   - [OpenCV](https://github.com/EyesOfThings/Software/wiki#opencv)  
+   - [libccv](https://github.com/EyesOfThings/Software/wiki#libccv)   
+   - [Quirc](https://github.com/EyesOfThings/Software/wiki#quirc)   
+   - [Crypto](https://github.com/EyesOfThings/Software/wiki#crypto)   
+   - [SDCardIO](https://github.com/EyesOfThings/Software/wiki#sdcardio)  
+   - [cblas](https://github.com/EyesOfThings/Software/wiki#cblas)  
+   - [embUnit](https://github.com/EyesOfThings/Software/wiki#embunit)  
+   - [libpng](https://github.com/EyesOfThings/Software/wiki#libpng)  
+   - [zlib](https://github.com/EyesOfThings/Software/wiki#zlib)  
+  
+1. [Applications]  
    - [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
-  
-1. [libccv](https://github.com/EyesOfThings/Software/wiki#libccv)   
    - [libccv Examples](https://github.com/EyesOfThings/Software/wiki#libccv-examples)  
-
-1. [Quirc](https://github.com/EyesOfThings/Software/wiki#quirc)   
    - [Quirc Example](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
-   
-1. [Crypto](https://github.com/EyesOfThings/Software/wiki#crypto)   
+  
+1. [Unittests]  
    - [crypto unittests](https://github.com/EyesOfThings/Software/wiki#crypto-unittests)  
-    
-1. [SDCardIO](https://github.com/EyesOfThings/Software/wiki#sdcardio)  
    - [sdcard unittests](https://github.com/EyesOfThings/Software/wiki#sdcard-unittests)  
-  
-1. [cblas](https://github.com/EyesOfThings/Software/wiki#cblas)  
-  
-1. [embUnit](https://github.com/EyesOfThings/Software/wiki#embunit)  
-  
-1. [libpng](https://github.com/EyesOfThings/Software/wiki#libpng)  
-  
-1. [zlib](https://github.com/EyesOfThings/Software/wiki#zlib)  
   
 # Overview  
   
