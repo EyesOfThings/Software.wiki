@@ -1,6 +1,6 @@
 **[[Home]]**  
   
-**[[Libraries]]**  
+**Libraries**  
   
 *[[OpenCV]]*
   
@@ -8,7 +8,7 @@
   
 *[[Quirc]]*  
   
-*[[Applications]]  
+*Applications  
   
 **[[OpenCV Examples]]  
   
