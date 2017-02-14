@@ -2,11 +2,11 @@
   
 **Myriad** 
   
-**Libraries**  
+* Libraries  
   
-* [[OpenCV]]  
+- [[OpenCV]]  
   
-* [[libccv]]  
+- [[libccv]]  
   
 * [[Quirc]]  
   
