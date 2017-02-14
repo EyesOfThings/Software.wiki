@@ -2,15 +2,15 @@
   
 **Libraries**  
   
-*[[OpenCV]]*  
+* [[OpenCV]]  
   
-*[[libccv]]*  
+* [[libccv]]  
   
-*[[Quirc]]*  
+* [[Quirc]]  
   
 *Applications  
   
-**[[OpenCV Examples]]  
+* [[OpenCV Examples]]  
   
 * [[libccv Examples]]  
   
