@@ -1,8 +1,8 @@
 # Index
   
+1. [Overview](https://github.com/EyesOfThings/Software/wiki#overview)  
 1. [Myriad]()  
-
-   1. [Overview](https://github.com/EyesOfThings/Software/wiki#overview)  
+ 
    1. [Libraries](https://github.com/EyesOfThings/Software/wiki#libraries)  
       - [OpenCV](https://github.com/EyesOfThings/Software/wiki#opencv)  
       - [libccv](https://github.com/EyesOfThings/Software/wiki#libccv)   
