@@ -1,8 +1,6 @@
 **[[Home]]** 
   
-**Myriad** 
-  
-- Libraries  
+**Libraries Myriad**  
   
 * [[OpenCV]]  
   
@@ -10,7 +8,7 @@
   
 * [[Quirc]]  
   
-**Applications**  
+**Applications Myriad**  
   
 * [[OpenCV Examples]]  
   
