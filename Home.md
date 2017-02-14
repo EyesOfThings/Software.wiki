@@ -11,7 +11,7 @@
    - [Quirc Example](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
    
 1. [Crypto](https://github.com/EyesOfThings/Software/wiki#crypto)   
-   - [crypto unittests]()  
+   - [crypto unittests](https://github.com/EyesOfThings/Software/wiki#crypto-unittests)  
     
 1. [SDCardIO](https://github.com/EyesOfThings/Software/wiki#sdcardio)  
    - [sdcard unittests](https://github.com/EyesOfThings/Software/wiki#sdcard-unittests)  
