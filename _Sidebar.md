@@ -2,7 +2,7 @@
   
 **Libraries**  
   
-*[[OpenCV]]*
+*[[OpenCV]]*  
   
 *[[libccv]]*  
   
