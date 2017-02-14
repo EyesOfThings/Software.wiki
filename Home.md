@@ -33,47 +33,26 @@ Unless stated otherwise, this code is released under the MIT License.
   
 We encourage you to contribute (e.g. new features, bug fixes, a great idea, etc.) to the project. All contributions are welcome and greatly appreciated!  
     
-# OpenCV  
+# Libraries  
+## OpenCV  
   
 OpenCV is a widely-used computer vision library with thousands of functions. OpenCV 1.0 has been ported to the EoT board. Additionally, functionality has been added so that later OpenCV versions can be executed in an external server.  
     
 [Read more](https://github.com/EyesOfThings/Software/wiki/OpenCV)  
   
-## OpenCV Examples  
-  
-This application runs several examples using the OpenCV library. 
-  
-[See a demo video here](https://www.flickr.com/photos/132007111@N03/25812548386/in/album-72157663571622754/)  
-  
-[Read more](https://github.com/EyesOfThings/Software/wiki/OpenCV-Examples)  
-  
-# libccv  
+## libccv  
   
 libccv is a minimalist open-source computer vision library for embedded devices. It has been ported to the EoT board with some limitations.  
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/libccv)  
   
-## libccv Examples  
-
-This application runs several examples using the libccv library.  
-  
-[Read more](https://github.com/EyesOfThings/Software/wiki/libccv-Examples)  
-
-# Quirc  
+## Quirc  
 
 Quirc is a library for extracting and decoding QR codes from images. It is fast enough to be used with real time video. 
   
-[Read more](https://github.com/EyesOfThings/Software/wiki/Quirc)  
-
-## Quirc Examples  
-
-This application runs several examples using the Quirc library. 
-
-[See a demo video here](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/)
-
-[Read more](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples)  
+[Read more](https://github.com/EyesOfThings/Software/wiki/Quirc)    
   
-# Crypto  
+## Crypto  
   
 Crypto is a library for file system encryption. It uses the symmetric key block cipher algorithm "Advanced Encryption Standard" (AES) with the Counter Mode (CTR) in order to provide data confidentiality.  
 
@@ -81,11 +60,7 @@ It is used in:
 - OpenCV Examples
 - libccv Examples  
    
-## crypto unittests  
-  
-This application runs several tests using the Crypto library.    
-  
-# SDCardIO  
+## SDCardIO  
   
 SDCardIO is a library for file system management. It is use to develop applications that interact with a Secure Digital Card (SDCard).  
   
@@ -94,11 +69,7 @@ It is used in:
 - libccv Examples  
 - Quirc Examples  
   
-## sdcard unittests  
-  
-This application runs several tests using the SDCardIO library.  
-  
-# cblas  
+## cblas  
   
 cblas is a combination of CBLAS and CLAPACK libraries adapted to Myriad 2.  
   
@@ -107,7 +78,7 @@ It is used in:
   
 [Read more on cblas/README.md](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/libs/leon/cblas/README.md)  
   
-# embUnit  
+## embUnit  
   
 Embedded Unit is unit testing framework for Embedded C System.  
   
@@ -117,7 +88,7 @@ It is used in:
   
 [Read more on embUnit/readme_en.txt](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/libs/leon/embUnit/readme_en.txt)  
   
-# libpng  
+## libpng  
   
 libpng is the official PNG reference library adapted to Myriad 2. It supports almost all PNG features, is extensible, and has been extensively tested for over 20 years.  
   
@@ -128,7 +99,7 @@ It is used in:
   
 [Read more on libpng/README.md](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/libs/leon/libpng/README.md)  
   
-# zlib  
+## zlib  
   
 zlib is a general purpose data compression library adapted to Myriad 2. All the code is thread safe.  The data format used by the zlib library is described by RFCs (Request for Comments) 1950 to 1952.  
   
@@ -138,4 +109,36 @@ It is used in:
 - libpng  
   
 [Read more on zlib/README.md](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/libs/leon/zlib/README.md)  
+  
+# Aplicattions  
+## OpenCV Examples  
+  
+This application runs several examples using the OpenCV library. 
+  
+[See a demo video here](https://www.flickr.com/photos/132007111@N03/25812548386/in/album-72157663571622754/)  
+  
+[Read more](https://github.com/EyesOfThings/Software/wiki/OpenCV-Examples)  
+  
+## libccv Examples  
+
+This application runs several examples using the libccv library.  
+  
+[Read more](https://github.com/EyesOfThings/Software/wiki/libccv-Examples)  
+  
+## Quirc Examples  
+
+This application runs several examples using the Quirc library. 
+
+[See a demo video here](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/)
+
+[Read more](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples)  
+   
+#Unittests  
+## crypto unittests  
+  
+This application runs several tests using the Crypto library.    
+  
+## sdcard unittests  
+  
+This application runs several tests using the SDCardIO library.  
   
