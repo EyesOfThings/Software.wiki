@@ -11,7 +11,8 @@
    - [Quirc Example](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
    
 1. [Crypto](https://github.com/EyesOfThings/Software/wiki#crypto)   
-  
+   - [crypto unittests]()  
+    
 1. [SDCardIO](https://github.com/EyesOfThings/Software/wiki#sdcardio)  
    - [sdcard unittests](https://github.com/EyesOfThings/Software/wiki#sdcard-unittests)  
   
@@ -81,6 +82,10 @@ It is used in:
 - OpenCV Examples
 - libccv Examples  
    
+## crypto unittests  
+  
+This application runs several tests using the Crypto library.    
+  
 # SDCardIO  
   
 SDCardIO is a library for file system management. It is use to develop applications that interact with a Secure Digital Card (SDCard).  
