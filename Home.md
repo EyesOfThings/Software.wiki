@@ -32,6 +32,8 @@ After more than a year of development we are gradually migrating to this public 
   
 The repository is essentially organized according to platform. 'Myriad' is the platform used by EoT. There are also folders for Android and desktop platforms.  
   
+Unless stated otherwise, this code is released under the MIT License.
+  
 We encourage you to contribute (e.g. new features, bug fixes, a great idea, etc.) to the project. All contributions are welcome and greatly appreciated!  
     
 # OpenCV  
