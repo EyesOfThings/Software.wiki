@@ -1,7 +1,7 @@
 # Index
   
 1. [Overview](https://github.com/EyesOfThings/Software/wiki#overview)  
-1. [Libraries]()  
+1. [Libraries](https://github.com/EyesOfThings/Software/wiki#libraries)  
    - [OpenCV](https://github.com/EyesOfThings/Software/wiki#opencv)  
    - [libccv](https://github.com/EyesOfThings/Software/wiki#libccv)   
    - [Quirc](https://github.com/EyesOfThings/Software/wiki#quirc)   
@@ -12,12 +12,12 @@
    - [libpng](https://github.com/EyesOfThings/Software/wiki#libpng)  
    - [zlib](https://github.com/EyesOfThings/Software/wiki#zlib)  
   
-1. [Applications]  
+1. [Applications](https://github.com/EyesOfThings/Software/wiki#aplicattions)  
    - [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
    - [libccv Examples](https://github.com/EyesOfThings/Software/wiki#libccv-examples)  
    - [Quirc Example](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
   
-1. [Unittests]  
+1. [Unittests](https://github.com/EyesOfThings/Software/wiki#unittests)  
    - [crypto unittests](https://github.com/EyesOfThings/Software/wiki#crypto-unittests)  
    - [sdcard unittests](https://github.com/EyesOfThings/Software/wiki#sdcard-unittests)  
   
