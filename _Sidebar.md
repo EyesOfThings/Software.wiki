@@ -1,14 +1,18 @@
 **[[Home]]**  
   
-**[[OpenCV]]**
+**[[Libraries]]**  
   
-* [[OpenCV Examples]]  
+*[[OpenCV]]*
   
-**[[libccv]]**
-
+*[[libccv]]*  
+  
+*[[Quirc]]*  
+  
+*[[Applications]]  
+  
+**[[OpenCV Examples]]  
+  
 * [[libccv Examples]]  
   
-**[[Quirc]]**  
-  
-* [[Quirc Examples]]
+* [[Quirc Examples]]  
   
