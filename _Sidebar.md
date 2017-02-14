@@ -8,7 +8,7 @@
   
 * [[Quirc]]  
   
-*Applications  
+**Applications**  
   
 * [[OpenCV Examples]]  
   
