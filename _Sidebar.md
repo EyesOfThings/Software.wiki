@@ -10,7 +10,7 @@
   
   * [[Quirc]]  
   
-* Applications Myriad  
+* Applications  
   
   * [[OpenCV Examples]]  
   
