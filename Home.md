@@ -18,11 +18,11 @@
   
 1. [cblas](https://github.com/EyesOfThings/Software/wiki#cblas)  
   
-1. [embUnit]()  
+1. [embUnit](https://github.com/EyesOfThings/Software/wiki#embunit)  
   
-1. [libpng]()  
+1. [libpng](https://github.com/EyesOfThings/Software/wiki#libpng)  
   
-1. [zlib]()  
+1. [zlib](https://github.com/EyesOfThings/Software/wiki#zlib)  
   
 # Overview  
   
