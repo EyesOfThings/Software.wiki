@@ -20,15 +20,15 @@
    1. [Applications](https://github.com/EyesOfThings/Software/wiki#applications)  
       - [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
       - [libccv Examples](https://github.com/EyesOfThings/Software/wiki#libccv-examples)  
-      - [Quirc Examples]()  
-      - [audio Example]()
-      - [HistogramMatching Example]()  
+      - [Quirc Examples](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
+      - [audio Example](https://github.com/EyesOfThings/Software/wiki#audio-example)
+      - [HistogramMatching Example](https://github.com/EyesOfThings/Software/wiki#histogrammatching-example)  
   
    1. [Unittests](https://github.com/EyesOfThings/Software/wiki#unittests)  
-      - [crypto]()  
-      - [sdcard]()   
-      - [HistogramMatching]()  
-      - [timeFunctions]()   
+      - [crypto](https://github.com/EyesOfThings/Software/wiki#crypto-1)  
+      - [sdcard](https://github.com/EyesOfThings/Software/wiki#sdcard)   
+      - [HistogramMatching](https://github.com/EyesOfThings/Software/wiki#histogrammatching-1)  
+      - [timeFunctions](https://github.com/EyesOfThings/Software/wiki#timefunctions-1)   
   
 # Overview  
   
@@ -161,11 +161,11 @@ This application runs several examples using the Quirc library.
 
 [Read more](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples)  
   
-### audio  
+### audio Example 
   
 This application runs an example using the Audio library.  
     
-### HistogramMatching Examples  
+### HistogramMatching Example  
   
 This application runs an example using the HistogramMatching library. 
 
