@@ -14,7 +14,7 @@
       - [libpng](https://github.com/EyesOfThings/Software/wiki#libpng)  
       - [zlib](https://github.com/EyesOfThings/Software/wiki#zlib)  
   
-   1. [Applications](https://github.com/EyesOfThings/Software/wiki#aplicattions)  
+   1. [Applicattions](https://github.com/EyesOfThings/Software/wiki#aplicattions)  
       - [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
       - [libccv Examples](https://github.com/EyesOfThings/Software/wiki#libccv-examples)  
       - [Quirc Example](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
