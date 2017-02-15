@@ -20,13 +20,13 @@
    1. [Applications](https://github.com/EyesOfThings/Software/wiki#applications)  
       - [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
       - [libccv Examples](https://github.com/EyesOfThings/Software/wiki#libccv-examples)  
-      - [Quirc Example](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
-      - [audio Example](https://github.com/EyesOfThings/Software/wiki#audio-1)
+      - [Quirc Examples]()  
+      - [audio Example]()
       - [HistogramMatching Example]()  
   
    1. [Unittests](https://github.com/EyesOfThings/Software/wiki#unittests)  
-      - [crypto unittests](https://github.com/EyesOfThings/Software/wiki#crypto-unittests)  
-      - [sdcard unittests](https://github.com/EyesOfThings/Software/wiki#sdcard-unittests)   
+      - [crypto]()  
+      - [sdcard]()   
       - [HistogramMatching]()  
       - [timeFunctions]()   
   
