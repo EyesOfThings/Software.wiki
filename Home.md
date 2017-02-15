@@ -65,7 +65,7 @@ It is used in:
    
 ### SDCardIO  
   
-SDCardIO is a library for file system management. It is use to develop applications that interact with a Secure Digital Card (SDCard).  
+SDCardIO is a library for file system management. It is use to develop applicattions that interact with a Secure Digital Card (SDCard).  
   
 It is used in:  
 - OpenCV Examples  
@@ -116,7 +116,7 @@ It is used in:
 ## Aplicattions  
 ### OpenCV Examples  
   
-This application runs several examples using the OpenCV library. 
+This applicattion runs several examples using the OpenCV library. 
   
 [See a demo video here](https://www.flickr.com/photos/132007111@N03/25812548386/in/album-72157663571622754/)  
   
@@ -124,13 +124,13 @@ This application runs several examples using the OpenCV library.
   
 ### libccv Examples  
 
-This application runs several examples using the libccv library.  
+This applicattion runs several examples using the libccv library.  
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/libccv-Examples)  
   
 ### Quirc Examples  
 
-This application runs several examples using the Quirc library. 
+This applicattion runs several examples using the Quirc library. 
 
 [See a demo video here](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/)
 
