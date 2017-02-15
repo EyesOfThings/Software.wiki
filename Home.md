@@ -13,15 +13,22 @@
       - [embUnit](https://github.com/EyesOfThings/Software/wiki#embunit)  
       - [libpng](https://github.com/EyesOfThings/Software/wiki#libpng)  
       - [zlib](https://github.com/EyesOfThings/Software/wiki#zlib)  
+      - [Audio]()  
+      - [HistogramMatching]()  
+      - [timeFunctions]()
   
    1. [Applications](https://github.com/EyesOfThings/Software/wiki#applications)  
       - [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
       - [libccv Examples](https://github.com/EyesOfThings/Software/wiki#libccv-examples)  
       - [Quirc Example](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
+      - [audio]()
+      - [HistogramMatching_example]()  
   
    1. [Unittests](https://github.com/EyesOfThings/Software/wiki#unittests)  
       - [crypto unittests](https://github.com/EyesOfThings/Software/wiki#crypto-unittests)  
       - [sdcard unittests](https://github.com/EyesOfThings/Software/wiki#sdcard-unittests)  
+      - [timeFunctions]()  
+      - [HistogramMatching]()  
   
 # Overview  
   
@@ -113,6 +120,22 @@ It is used in:
   
 [Read more on zlib/README.md](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/libs/leon/zlib/README.md)  
   
+## Audio  
+  
+Audio library provides functions for playing and recording audio in the Myriad 2. Other providing functions are:  
+  
+- Encoding ".wave" and ".opus" files.  
+- Audio ring buffer.  
+- Set up the audio chip.  
+- Send and receive audio to/from the audio chip.  
+
+
+  
+
+  
+
+
+
 ## Applications  
 ### OpenCV Examples  
   
