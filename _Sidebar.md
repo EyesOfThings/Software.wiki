@@ -10,6 +10,8 @@
   
   * [[Quirc]]  
   
+  * [[Audio]]  
+  
 * Applications  
   
   * [[OpenCV Examples]]  
