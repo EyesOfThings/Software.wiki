@@ -120,14 +120,11 @@ It is used in:
   
 [Read more on zlib/README.md](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/libs/leon/zlib/README.md)  
   
-## Audio  
+### Audio  
   
 Audio library provides functions for playing and recording audio in the Myriad 2.  
   
-[Read more]()  
-  
-  
-
+[Read more](https://github.com/EyesOfThings/Software/wiki/Audio)   
 
 
 ## Applications  
@@ -152,7 +149,11 @@ This application runs several examples using the Quirc library.
 [See a demo video here](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/)
 
 [Read more](https://github.com/EyesOfThings/Software/wiki/Quirc-Examples)  
-   
+  
+### audio  
+  
+This application runs an example using the Audio library.  
+    
 ## Unittests  
 ### crypto unittests  
   
