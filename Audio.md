@@ -27,6 +27,6 @@ It is main features are:
   
 # Demo videos  
   
-- See an [audio recording's demo video here](https://www.flickr.com/photos/132007111@N03/26851171320/in/album-72157663571622754/).  
-- See an [audio output's demo video here](https://www.flickr.com/photos/132007111@N03/25185937566/in/album-72157663571622754/).  
+- See an [audio recording demo video here](https://www.flickr.com/photos/132007111@N03/26851171320/in/album-72157663571622754/).  
+- See an [audio output demo video here](https://www.flickr.com/photos/132007111@N03/25185937566/in/album-72157663571622754/).  
   
