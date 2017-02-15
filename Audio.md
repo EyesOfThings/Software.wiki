@@ -6,8 +6,9 @@
   
 # Introduction  
   
-Audio library provides functions for playing and recording audio in the Myriad 2. Others functions are:  
+Audio library provides functions for:  
   
+- Playing and recording audio.
 - Encoding ".wave" and ".opus" files.  
 - Audio ring buffer.  
 - Set up the audio chip.  
