@@ -128,8 +128,16 @@ Audio library provides functions for playing and recording audio in the Myriad 2
 
 ### HistogramMatching  
   
-HistogramMatching library   
-
+HistogramMatching library provides functions to:  
+  
+- Convert images into different colour spaces.
+- Compute colour histograms.
+- Compute histogram matching scores.  
+  
+### timeFunctions  
+  
+timeFunctions library provides common time functions.  
+ 
 ## Applications  
 ### OpenCV Examples  
   
@@ -157,12 +165,24 @@ This application runs several examples using the Quirc library.
   
 This application runs an example using the Audio library.  
     
+### HistogramMatching Examples  
+  
+This application runs an example using the HistogramMatching library. 
+
 ## Unittests  
-### crypto unittests  
+### crypto  
   
 This application runs several tests using the Crypto library.    
   
-## sdcard unittests  
+### sdcard  
   
 This application runs several tests using the SDCardIO library.  
   
+### HistogramMatching  
+  
+This application runs several tests using the HistogramMatching library.  
+  
+### timeFunctions  
+  
+This application runs several tests using the timeFunctions library.  
+   
