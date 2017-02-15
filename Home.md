@@ -14,7 +14,7 @@
       - [libpng](https://github.com/EyesOfThings/Software/wiki#libpng)  
       - [zlib](https://github.com/EyesOfThings/Software/wiki#zlib)  
   
-   1. [Applicattions](https://github.com/EyesOfThings/Software/wiki#aplicattions)  
+   1. [Applications](https://github.com/EyesOfThings/Software/wiki#aplications)  
       - [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
       - [libccv Examples](https://github.com/EyesOfThings/Software/wiki#libccv-examples)  
       - [Quirc Example](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
@@ -65,7 +65,7 @@ It is used in:
    
 ### SDCardIO  
   
-SDCardIO is a library for file system management. It is use to develop applicattions that interact with a Secure Digital Card (SDCard).  
+SDCardIO is a library for file system management. It is use to develop applications that interact with a Secure Digital Card (SDCard).  
   
 It is used in:  
 - OpenCV Examples  
@@ -113,10 +113,10 @@ It is used in:
   
 [Read more on zlib/README.md](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/libs/leon/zlib/README.md)  
   
-## Aplicattions  
+## Applications  
 ### OpenCV Examples  
   
-This applicattion runs several examples using the OpenCV library. 
+This application runs several examples using the OpenCV library. 
   
 [See a demo video here](https://www.flickr.com/photos/132007111@N03/25812548386/in/album-72157663571622754/)  
   
@@ -124,13 +124,13 @@ This applicattion runs several examples using the OpenCV library.
   
 ### libccv Examples  
 
-This applicattion runs several examples using the libccv library.  
+This application runs several examples using the libccv library.  
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/libccv-Examples)  
   
 ### Quirc Examples  
 
-This applicattion runs several examples using the Quirc library. 
+This application runs several examples using the Quirc library. 
 
 [See a demo video here](https://www.flickr.com/photos/132007111@N03/25187556153/in/album-72157663571622754/)
 
