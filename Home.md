@@ -26,9 +26,9 @@
   
    1. [Unittests](https://github.com/EyesOfThings/Software/wiki#unittests)  
       - [crypto unittests](https://github.com/EyesOfThings/Software/wiki#crypto-unittests)  
-      - [sdcard unittests](https://github.com/EyesOfThings/Software/wiki#sdcard-unittests)  
-      - [timeFunctions]()  
+      - [sdcard unittests](https://github.com/EyesOfThings/Software/wiki#sdcard-unittests)   
       - [HistogramMatching]()  
+      - [timeFunctions]()   
   
 # Overview  
   
@@ -126,6 +126,9 @@ Audio library provides functions for playing and recording audio in the Myriad 2
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/Audio)   
 
+### HistogramMatching  
+  
+HistogramMatching library   
 
 ## Applications  
 ### OpenCV Examples  
