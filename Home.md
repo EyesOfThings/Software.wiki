@@ -81,7 +81,7 @@ It is used in:
    
 ### SDCardIO  
   
-SDCardIO is a library for file system management. It is use to develop applications that interact with a Secure Digital Card (SDCard).  
+SDCardIO is a library for file system management. It is used to develop applications that interact with the SD card in the EoT board.  
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/SDCardIO)  
   
@@ -152,11 +152,11 @@ ElfLoader library provides functionality to load ELF files from the flash into t
   
 ### FlashIO  
   
-FlashIO library provides functions for read/write file from/to the Flash-EEPROM. It provides a minimal filesystem for the flash memory to manage the placement and retrieval of the individual applications (bootloader, control mode and user apps) in the flash memory.  
+FlashIO library provides functions for read/write file access from/to the EoT Flash-EEPROM. It provides a minimal filesystem for the flash memory to manage the placement and retrieval of the individual applications (bootloader, control mode and user apps) in the flash memory.  
   
 ### WifiFunctions  
   
-WiFiFunctions library provides common wifi functions such as handling WLAN events, generating an Acces Point or changing the operation mode of the device.  
+WiFiFunctions library provides common wifi functions such as handling WLAN events, generating an Access Point or changing the operation mode of the device.  
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/WifiFunctions)  
   
@@ -198,7 +198,7 @@ This application runs an example using the HistogramMatching library.
 ### Controller Example  
   
 This application runs an example using the following libraries:  
-- FashIO  
+- FlashIO  
 - Crypto  
 - SDCardIO  
   
@@ -233,7 +233,7 @@ This application runs several tests using the FlashIO library.
 
 ### flash rtems  
   
-This application runs several tests using the FlashIO library with rtems components.  
+This application runs several tests using the FlashIO library with RTEMS components.  
   
 ### wifiFunctions unittests   
   
