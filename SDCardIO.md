@@ -1,9 +1,9 @@
 # Index  
   
-1. Introduction   
-1. Limitations   
-1. Dependencies  
-1. Licensing  
+1. [Introduction](https://github.com/EyesOfThings/Software/wiki/SDCardIO#introduction)   
+1. [Limitations](https://github.com/EyesOfThings/Software/wiki/SDCardIO#limitations)   
+1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/SDCardIO#dependencies)  
+1. [Licensing](https://github.com/EyesOfThings/Software/wiki/SDCardIO#licensing)  
   
 # Introduction  
   
