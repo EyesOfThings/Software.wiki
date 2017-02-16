@@ -22,7 +22,7 @@ This code flashes a file in the flash memory of the WiFi chip. In this case, it 
   
 This application connects to a server previously created in the cloud (https://www.pythonanywhere.com, which comes with OpenCV 2.4 pre-installed). The sample application sends a POST request to the REST API of the server, including a picture which is read from the SD card. The server example returns its width and height in pixels.  
   
-[Read more]()  
+[Read more](https://github.com/EyesOfThings/Software/tree/master/Platform%20Software/myriad/apps/RTEMS_API_REST_example)  
   
 ## Dependencies  
 - Crypto  
