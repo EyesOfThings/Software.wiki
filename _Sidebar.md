@@ -30,7 +30,7 @@
   
   * [[sdcard]]  
   
-  * [wifiFunctions unittests]  
+  * [[wifiFunctions unittests]]  
   
 
   
