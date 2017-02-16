@@ -1,3 +1,36 @@
 # Index  
   
-1. 
+1. [flashWifiCertificate]()  
+   - [Dependencies]()  
+1. [RTEMS_API_REST_example]()  
+   - [Dependencies]()  
+1. [sdcard_wifi_example]()  
+   - [Dependencies]()  
+1. [wifi_example]()  
+   - [Dependencies]()  
+  
+# flashWifiCertificate  
+  
+This code flashes a file in the flash memory of the WiFi chip. In this case, it flashes the google certificate (google.der file previously stored in the SD card) neccesary to stablish a connection with the Google Cloud Vision API.  
+  
+## Dependencies  
+- Crypto  
+- SDCardIO  
+- WifiFunctions  
+  
+# RTEMS_API_REST_example  
+  
+This application connects to a server previously created in the cloud (https://www.pythonanywhere.com, which comes with OpenCV 2.4 pre-installed). The sample application sends a POST request to the REST API of the server, including a picture which is read from the SD card. The server example returns its width and height in pixels.  
+  
+[Read more]()  
+  
+## Dependencies  
+- Crypto  
+- SDCardIO  
+- WifiFunctions  
+  
+# sdcard_wifi_example  
+  
+
+
+
