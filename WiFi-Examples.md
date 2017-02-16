@@ -31,6 +31,17 @@ This application connects to a server previously created in the cloud (https://w
   
 # sdcard_wifi_example  
   
-
-
-
+This application connects to the Myriad 2 creating an Access Point and writes/read information on the SDCard.  
+  
+## Dependencies  
+- Crypto  
+- SDCardIO  
+- WifiFunctions  
+  
+# wifi_example  
+  
+This application generates an Access Point in the Myriad 2.   
+  
+## Dependencies  
+- WifiFunctions  
+  
