@@ -36,7 +36,7 @@
       - [timeFunctions](https://github.com/EyesOfThings/Software/wiki#timefunctions-1)   
       - [flash]()  
       - [flash rtems]()  
-      - [wifiFunctions]()  
+      - [wifiFunctions unittests]()  
   
 # Overview  
   
@@ -230,7 +230,7 @@ This application runs several tests using the FlashIO library.
   
 This application runs several tests using the FlashIO library with rtems components.  
   
-### wifiFunctions   
+### wifiFunctions unittests   
   
 This application runs several tests using the WiFiFunctions library.  
   
