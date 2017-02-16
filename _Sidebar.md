@@ -14,6 +14,8 @@
   
   * [[Audio]]  
   
+  * [[HistogramMatching]]  
+  
 * Applications  
   
   * [[OpenCV Examples]]  
