@@ -26,7 +26,7 @@
   
   * [[Quirc Examples]]  
   
-  * [[Wifi Examples]]  
+  * [[WiFi Examples]]  
   
 * Unittests  
   
