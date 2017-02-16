@@ -152,7 +152,7 @@ ElfLoader library provides functionality to load ELF files from the flash into t
   
 ### FlashIO  
   
-FlashIO library provides functions for read/write file access from/to the EoT Flash-EEPROM. It provides a minimal filesystem for the flash memory to manage the placement and retrieval of the individual applications (bootloader, control mode and user apps) in the flash memory.  
+FlashIO library provides functions for read/write file access from/to the EoT Flash-EEPROM. It provides a minimal filesystem for the flash memory to manage the placement and retrieval of the individual applications (bootloader, control mode and user apps) in the EoT flash memory.  
   
 ### WifiFunctions  
   
