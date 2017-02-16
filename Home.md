@@ -139,7 +139,7 @@ HistogramMatching library provides functions to:
 - Compute colour histograms.
 - Compute histogram matching scores.  
   
-[Read more]()  
+[Read more](https://github.com/EyesOfThings/Software/wiki/HistogramMatching)  
   
 ### timeFunctions  
   
