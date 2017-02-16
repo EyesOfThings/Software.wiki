@@ -3,7 +3,7 @@
 1. [Introduction](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#introduction)  
 1. [Functionality provided](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#functionality-provided)  
 1. [WiFi power policies](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#wifi-power-policies)  
-   - [WiFiFunctions power management functions](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#wififunctions-power-management-functions)  
+   - [WifiFunctions power management functions](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#wififunctions-power-management-functions)  
 1. [Limitations](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#limitations)  
 1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#dependencies)  
 1. [Licensing](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#licensing)  
@@ -37,7 +37,7 @@ The WiFi subsystem supports predefined power management policies which allow a h
 - **Long Sleep Interval** – This low power mode comes with a desired max sleep time parameter. The parameter reflects the desired sleep interval between two consecutive wakeups for beacon reception. The WiFi module computes the desired time and wakes up to the next DTIM that does not exceed the specified time. The maximum allowed desired max sleep time parameter is two seconds.  
 - **Low latency power** – This device power management algorithm exploits opportunities to lower its power mode. Trade-off tends toward power conservation performance.  
   
-## WiFiFunctions power management functions  
+## WifiFunctions power management functions  
   
 - i32 setWlanPower (_u8 power) --> This function changes the operational power of the device.  
 - _i32 setPowerPolicy (_u8 policy) --> This function sets the device power policy.  
