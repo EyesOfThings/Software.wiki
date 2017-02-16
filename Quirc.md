@@ -29,7 +29,7 @@ There are some known limitations:
   
 # Dependencies
   
-No external dependences.  
+No external dependencies.  
   
 # Licensing  
   
@@ -38,5 +38,3 @@ Permission to use, copy, modify, and/or distribute this software for any purpose
 https://github.com/dlbeer/quirc  
 Copyright (C) 2010-2012 Daniel Beer <dlbeer@gmail.com>  
   
-
-
