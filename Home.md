@@ -148,7 +148,7 @@ timeFunctions library provides common time functions.
   
 ### ElfLoader  
   
-ElfLoader library provides functionality to load an elf binary file from the flash into the memory.  
+ElfLoader library provides functionality to load ELF files from the flash into the memory (ELF files are the binary application files).
   
 ### FlashIO  
   
