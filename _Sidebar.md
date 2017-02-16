@@ -26,6 +26,8 @@
   
   * [[Quirc Examples]]  
   
+  * [[Wifi Examples]]  
+  
 * Unittests  
   
   * [[sdcard]]  
