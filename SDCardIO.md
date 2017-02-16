@@ -13,10 +13,13 @@ This module contains functions to provide access to files and directories on the
   
 # Limitations  
   
-
-
-
-
-
+There are two known issues which prevent some SD cards from working in the EoT device. The first issue is due to an incompatible formatting of the SD card. Such cases can be resolved by following the formatting instructions in the documentation of the Movidius MDK. The other issue appears to be related to the specific SD card in use. This may possibly be caused either by a defective SD card or a bug in RTEMS.  
   
+1. Dependencies  
+  
+No external dependencies.  
+  
+1. Licensing 
+  
+The unit tests use the embUnit, a unit testing library for embedded systems, which uses the MIT/X Consortium License.  
   
