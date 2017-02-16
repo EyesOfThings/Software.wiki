@@ -15,7 +15,10 @@
       - [zlib](https://github.com/EyesOfThings/Software/wiki#zlib)  
       - [Audio](https://github.com/EyesOfThings/Software/wiki#audio)  
       - [HistogramMatching](https://github.com/EyesOfThings/Software/wiki#histogrammatching)  
-      - [timeFunctions](https://github.com/EyesOfThings/Software/wiki#timefunctions)
+      - [timeFunctions](https://github.com/EyesOfThings/Software/wiki#timefunctions)  
+      - [ElfLoader]()  
+      - [FlashIO]()  
+      - [WifiFunctions]()
   
    1. [Applications](https://github.com/EyesOfThings/Software/wiki#applications)  
       - [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
@@ -23,12 +26,17 @@
       - [Quirc Examples](https://github.com/EyesOfThings/Software/wiki#quirc-examples)  
       - [audio Example](https://github.com/EyesOfThings/Software/wiki#audio-example)
       - [HistogramMatching Example](https://github.com/EyesOfThings/Software/wiki#histogrammatching-example)  
+      - [Controller Example]()    
+      - [WiFi Examples]()  
   
    1. [Unittests](https://github.com/EyesOfThings/Software/wiki#unittests)  
       - [crypto](https://github.com/EyesOfThings/Software/wiki#crypto-1)  
       - [sdcard](https://github.com/EyesOfThings/Software/wiki#sdcard)   
       - [HistogramMatching](https://github.com/EyesOfThings/Software/wiki#histogrammatching-1)  
       - [timeFunctions](https://github.com/EyesOfThings/Software/wiki#timefunctions-1)   
+      - [flash]()  
+      - [flash rtems]()  
+      - [wifi Functions]()  
   
 # Overview  
   
@@ -137,7 +145,19 @@ HistogramMatching library provides functions to:
 ### timeFunctions  
   
 timeFunctions library provides common time functions.  
- 
+  
+### ElfLoader  
+  
+ElfLoader library provides functionality to load an elf binary file from the flash into the memory.  
+  
+### FlashIO  
+  
+FlashIO library provides functions for read/write file from/to the Flash-EEPROM.
+  
+### WifiFunctions  
+  
+WiFiFunctions library provides common wifi functions such as handling WLAN events, generating an Acces Point or changing the operation mode of the device.  
+  
 ## Applications  
 ### OpenCV Examples  
   
@@ -168,7 +188,20 @@ This application runs an example using the Audio library.
 ### HistogramMatching Example  
   
 This application runs an example using the HistogramMatching library. 
-
+  
+### Controller Example  
+  
+This application runs an example using the following libraries:  
+- FashIO  
+- Crypto  
+- SDCardIO  
+  
+### WiFi Examples  
+ 
+This application runs several examples using the WiFi library. 
+  
+[Read more]()  
+  
 ## Unittests  
 ### crypto  
   
@@ -186,3 +219,13 @@ This application runs several tests using the HistogramMatching library.
   
 This application runs several tests using the timeFunctions library.  
    
+### flash  
+  
+This application runs several tests using the FlashIO library.
+
+### flash rtems  
+  
+This application runs several tests using the FlashIO library with rtems components.  
+  
+
+
