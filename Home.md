@@ -36,7 +36,7 @@
       - [timeFunctions](https://github.com/EyesOfThings/Software/wiki#timefunctions-1)   
       - [flash]()  
       - [flash rtems]()  
-      - [wifi Functions]()  
+      - [wifiFunctions]()  
   
 # Overview  
   
