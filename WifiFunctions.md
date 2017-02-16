@@ -2,8 +2,8 @@
   
 1. [Introduction](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#introduction)  
 1. [Functionality provided](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#functionality-provided)  
-1. [WiFi power policies]()  
-   - [WiFiFunctions power management functions]()  
+1. [WiFi power policies](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#wifi-power-policies)  
+   - [WiFiFunctions power management functions](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#wififunctions-power-management-functions)  
 1. [Limitations](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#limitations)  
 1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#dependencies)  
 1. [Licensing](https://github.com/EyesOfThings/Software/wiki/WifiFunctions#licensing)  
