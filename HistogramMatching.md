@@ -1,7 +1,7 @@
 # Index  
   
-1. Introduction  
-1. Features   
+1. [Introduction](https://github.com/EyesOfThings/Software/wiki/HistogramMatching#introduction)  
+1. [Features](https://github.com/EyesOfThings/Software/wiki/HistogramMatching#features)   
   
 # Introduction  
   
