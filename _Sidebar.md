@@ -16,6 +16,8 @@
   
   * [[HistogramMatching]]  
   
+  * [[WifiFunctions]]  
+  
 * Applications  
   
   * [[OpenCV Examples]]  
