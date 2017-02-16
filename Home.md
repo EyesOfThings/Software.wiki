@@ -157,7 +157,7 @@ FlashIO library provides functions for read/write file from/to the Flash-EEPROM.
   
 WiFiFunctions library provides common wifi functions such as handling WLAN events, generating an Acces Point or changing the operation mode of the device.  
   
-[Read more]()  
+[Read more](https://github.com/EyesOfThings/Software/wiki/WifiFunctions)  
   
 ## Applications  
 ### OpenCV Examples  
@@ -230,5 +230,11 @@ This application runs several tests using the FlashIO library.
   
 This application runs several tests using the FlashIO library with rtems components.  
   
+### wifiFunctions   
+  
+This application runs several tests using the WiFiFunctions library.  
+  
+[Read more]()  
+    
 
 
