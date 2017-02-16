@@ -10,6 +10,8 @@
   
   * [[Quirc]]  
   
+  * [[SDCardIO]]  
+  
   * [[Audio]]  
   
 * Applications  
