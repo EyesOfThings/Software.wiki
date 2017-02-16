@@ -73,7 +73,7 @@ Quirc is a library for extracting and decoding QR codes from images. It is fast 
   
 ### Crypto  
   
-Crypto is a library for file system encryption. It uses the symmetric key block cipher algorithm "Advanced Encryption Standard" (AES) with the Counter Mode (CTR) in order to provide data confidentiality.  
+Crypto is a library for file system encryption. It uses the symmetric key block cipher algorithm "Advanced Encryption Standard" (AES) with the Counter Mode (CTR) in order to provide data confidentiality. The cryptographic functionality is applied on the file system in the SD card (see [SDCardIO](https://github.com/EyesOfThings/Software/wiki#sdcardio)).  
 
 It is used in:  
 - OpenCV Examples
