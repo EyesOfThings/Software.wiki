@@ -82,10 +82,7 @@ It is used in:
   
 SDCardIO is a library for file system management. It is use to develop applications that interact with a Secure Digital Card (SDCard).  
   
-It is used in:  
-- OpenCV Examples  
-- libccv Examples  
-- Quirc Examples  
+[Read more]() 
   
 ### cblas  
   
