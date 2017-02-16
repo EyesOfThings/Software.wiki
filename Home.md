@@ -151,11 +151,13 @@ ElfLoader library provides functionality to load ELF files from the flash into t
   
 ### FlashIO  
   
-FlashIO library provides functions for read/write file from/to the Flash-EEPROM.
+FlashIO library provides functions for read/write file from/to the Flash-EEPROM. It provides a minimal filesystem for the flash memory to manage the placement and retrieval of the individual applications (bootloader, control mode and user apps) in the flash memory.  
   
 ### WifiFunctions  
   
 WiFiFunctions library provides common wifi functions such as handling WLAN events, generating an Acces Point or changing the operation mode of the device.  
+  
+[Read more]()  
   
 ## Applications  
 ### OpenCV Examples  
