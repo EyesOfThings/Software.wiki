@@ -1,7 +1,7 @@
 #Index  
   
-1. Tests performed  
-1. Expected output  
+1. [Tests performed](https://github.com/EyesOfThings/Software/wiki/wifiFunctions-unittests#tests-performed)  
+1. [Expected output](https://github.com/EyesOfThings/Software/wiki/wifiFunctions-unittests#expected-output)  
   
 # Tests performed  
   
