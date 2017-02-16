@@ -87,7 +87,7 @@ SDCardIO is a library for file system management. It is used to develop applicat
   
 ### cblas  
   
-cblas is a combination of CBLAS and CLAPACK libraries adapted to Myriad 2.  
+cblas is a combination of CBLAS and CLAPACK libraries ported to the Myriad 2 SoC.  
   
 It is used in:  
 - libccv     
@@ -106,7 +106,7 @@ It is used in:
   
 ### libpng  
   
-libpng is the official PNG reference library adapted to Myriad 2. It supports almost all PNG features, is extensible, and has been extensively tested for over 20 years.  
+libpng is the official PNG reference library ported to the Myriad 2 SoC. It supports almost all PNG features, is extensible, and has been extensively tested for over 20 years.  
   
 It is used in:  
 - OpenCV   
@@ -117,7 +117,7 @@ It is used in:
   
 ### zlib  
   
-zlib is a general purpose data compression library adapted to Myriad 2. All the code is thread safe.  The data format used by the zlib library is described by RFCs (Request for Comments) 1950 to 1952.  
+zlib is a general purpose data compression library ported to the Myriad 2 SoC. All the code is thread safe.  The data format used by the zlib library is described by RFCs (Request for Comments) 1950 to 1952.  
   
 It is used in:  
 - OpenCV   
