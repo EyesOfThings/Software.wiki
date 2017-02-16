@@ -10,7 +10,7 @@
   
 # Introduction   
   
-In this task, software has been developed on top of the SPI driver, developed by Movidius, for the [WiFi module CC3100MOD](http://www.ti.com/product/cc3100mod?keyMatch=%20CC3100MOD&tisearch=%20Search-%20EN) from Texas Instruments. This software provides a layer of functions for creating an ad-hoc WiFi, establishing a connection with another device using the desktop and mobile APIs defined in Tasks “Middleware API Desktop” and “Middleware API Android”, sending/receiving data (of any kind) and closing connection. Moreover, the application developed in Task “Control Mode” directly depends on this.  
+In this task, software has been developed on top of the SPI driver, developed by Movidius, for the [WiFi module CC3100MOD](http://www.ti.com/product/cc3100mod?keyMatch=%20CC3100MOD&tisearch=%20Search-%20EN) used in EoT. This software provides a layer of functions for creating an ad-hoc WiFi, establishing a connection with another device using the desktop and mobile APIs defined in Tasks “Middleware API Desktop” and “Middleware API Android”, sending/receiving data (of any kind) and closing connection. Moreover, the application developed in Task “Control Mode” directly depends on this.  
   
 [[images/wifiFunctions.jpg]]  
   
