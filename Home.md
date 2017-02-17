@@ -255,7 +255,7 @@ This application runs several tests using the WiFiFunctions library.
   
 Paho Java Client is an MQTT client library written in Java for developing applications that runs on the Java Virtual Machine, JVM. Moreover, it can be used under Android through the Paho Android Service.  
   
-[Read more]()  
+[Read more](https://github.com/EyesOfThings/Software/wiki/Paho)  
   
 ## Applications  
 ### EoT control mode java  
