@@ -41,8 +41,11 @@
   
 1. [Desktop]()  
    
-   1. [
-
+   1. [Libraries]()  
+      - [paho]()  
+   
+   1. [Applications]()  
+      - [EoT control mode java]()  
   
 # Overview  
   
@@ -246,5 +249,10 @@ This application runs several tests using the WiFiFunctions library.
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/wifiFunctions-unittests)  
     
+# Desktop  
+## Libraries  
+### paho  
+  
+
 
 
