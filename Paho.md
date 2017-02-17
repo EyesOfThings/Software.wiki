@@ -11,7 +11,7 @@ MQTT is a lightweight publish/subscribe protocol designed for use over TCP/IP ne
   
 The typical scenario is that of an embedded client which connects to an MQTT server (message broker) in the cloud:  
   
-[[]]  
+[[images/mqttProtocol.png]]  
   
 Again, in this scenario the brokering service has to be purchased by the user, or else it has to be installed on a locally-managed server. In the EoT project a novel architecture in which each EoT device can act as a broker is proposed. This way no external server will be required, and data will not be initially sent through the Internet. In fact, the configuration device (another device as smartphone, tablet or PC) and the EoT node do not need to be in a WiFi network infrastructure, since an ad hoc network is created by the EoT device by default. This allows setting up applications in which only the EoT and another device are involved. That is in fact the default mode upon boot, with the additional possibility of connecting to an existing WiFi network. As a result, depending on the final application an EoT device can be configured to work at 3 levels:  
 1) Single device mode (with the only requirement of a configuration device, typically a smartphone, tablet or laptop, connecting to the EoT-generated ad-hoc WiFi).  
