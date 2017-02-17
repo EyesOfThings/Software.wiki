@@ -39,6 +39,11 @@
       - [flash rtems](https://github.com/EyesOfThings/Software/wiki#flash-rtems)  
       - [wifiFunctions unittests](https://github.com/EyesOfThings/Software/wiki#wififunctions-unittests)  
   
+1. [Desktop]()  
+   
+   1. [
+
+  
 # Overview  
   
 Welcome to the software wiki of "Eyes of Things", an international project focused on building an open embedded computer vision platform. See more information about EoT in the [website](http://eyesofthings.eu/?page_id=228).  
