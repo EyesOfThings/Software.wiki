@@ -28,6 +28,46 @@ The application is divided into three tabbed panels:
 1. Configuration panel. Allows the user to configure the EoT device and manage the files stored in the SD card.  
 1. Snapshot panel. Where the user can request a snapshot from the EoT device camera.  
   
-Before connecting the EoT Control Mode Desktop application to the EoT device the computer should be connected to the EoT device AP.
+Before connecting the EoT Control Mode Desktop application to the EoT device the computer should be connected to the EoT device AP.  
+  
+Once the computer is connected to the EoT device AP, the MQTT client can be connected to the Pulga broker using the correct IP address and Port.  
+  
+After that, it is possible to use the application as a common MQTT client, performing topic subscriptions and publishing messages to topics.  
+  
+In the Configuration panel there are options that allow the user to configure WiFi and time and manage Flash and SD card memories.  
+  
+The EoT device WiFi configuration includes options to:
+•
+•
+•
+create an AP with new parameters,
+connect the device with an existing AP and
+reset the device AP settings to the default profile.  
+  
+If the device's WiFi configuration is changed, the desktop application is restarted
+and the user needs to connect the computer to the new device AP or the same
+wireless network the device is connected to. Then, the client-broker connection
+should be established again.  
+  
+In order to set the current time values in the EoT device it is possible to use the
+Date & Time settings provided in the desktop application. This allows the user to
+get the current time of the computer and set them in the device. In addition, it is
+possible to check the current time of the EoT device.  
+ 
+Finally, the SD card management options are divided into two parts. The first
+part shows the directory tree of the SD card. Through the mouse right click the
+user can delete the content of a directory (including the root directory), delete a
+directory and its content, delete a file and create new directories. On the other
+hand, the second part allows to upload and download files to and from the SD
+card. 
+
+Note that when the EoT device is in AP mode (by default) only one client can be
+connected to it. This is considered a desiarable feature in terms of security. On
+the other hand, the Java application was tested with up to three clients. In order
+to do this, a device (Android smartphone) was used to generate a Wifi AP, and
+then the EoT device plus other two devices connected to that same Wifi and
+exchanged messages that were brokered by the EoT device.
+
+
 
 
