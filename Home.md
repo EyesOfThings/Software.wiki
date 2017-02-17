@@ -260,7 +260,7 @@ Paho Java Client is an MQTT client library written in Java for developing applic
 ## Applications  
 ### EoT control mode java  
   
-It connects the client with the broker using the Paho MQTT library through a network connection in order to send and receive small messages.  
+This is an example application that connects and interacts with the EoT control mode (pulga_control_app). It provides a way to use the basic device access and configuration functionalities available in that mode. Communication is done through a specific API used via MQTT messages.  
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/EoT-control-mode-java)  
   
