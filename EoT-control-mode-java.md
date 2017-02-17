@@ -1,13 +1,13 @@
 # Index  
   
-1. Introduction  
-   - Clases
-1. Use of the Application  
-1. Limitations  
-1. Dependencies  
-1. Additional information  
+1. [Introduction]()  
+   - [Clases](https://github.com/EyesOfThings/Software/wiki/EoT-control-mode-java#clases)  
+1. [Use of the Application](https://github.com/EyesOfThings/Software/wiki/EoT-control-mode-java#use-of-the-application)  
+1. [Limitations](https://github.com/EyesOfThings/Software/wiki/EoT-control-mode-java#limitations)  
+1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/EoT-control-mode-java#dependencies)  
+1. [Additional information](https://github.com/EyesOfThings/Software/wiki/EoT-control-mode-java#additional-information)  
   
-1. Introduction  
+# Introduction  
   
 The MQTT application only requires an MQTT library that connects the client with the broker through a network connection in order to send and receive small messages. There are many open-source MQTT client libraries available for a variety of programming languages such as Java, JavaScript, C, C++, C#, Go, iOS, .NET, Android, or Arduino.  
   
@@ -62,5 +62,5 @@ In order to configure an IDE for help with the development and compiling process
   
 Additional information can be checked in following links:
 
-- [MQTT client application developed in JAVA (JAVA API)](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D3.1.pdf)  
+- [MQTT client application developed in Java (JAVA API)](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D3.1.pdf)  
   
