@@ -39,13 +39,13 @@
       - [flash rtems](https://github.com/EyesOfThings/Software/wiki#flash-rtems)  
       - [wifiFunctions unittests](https://github.com/EyesOfThings/Software/wiki#wififunctions-unittests)  
   
-1. [Desktop]()  
+1. [Desktop](https://github.com/EyesOfThings/Software/wiki#desktop)  
    
-   1. [Libraries]()  
-      - [Paho]()  
+   1. [Libraries](https://github.com/EyesOfThings/Software/wiki#libraries-1)  
+      - [Paho](https://github.com/EyesOfThings/Software/wiki#paho)  
    
-   1. [Applications]()  
-      - [EoT control mode java]()  
+   1. [Applications](https://github.com/EyesOfThings/Software/wiki#applications-1)  
+      - [EoT control mode java](https://github.com/EyesOfThings/Software/wiki#eot-control-mode-java)  
   
 # Overview  
   
