@@ -42,7 +42,7 @@
 1. [Desktop]()  
    
    1. [Libraries]()  
-      - [paho]()  
+      - [Paho]()  
    
    1. [Applications]()  
       - [EoT control mode java]()  
@@ -251,8 +251,22 @@ This application runs several tests using the WiFiFunctions library.
     
 # Desktop  
 ## Libraries  
-### paho  
+### Paho  
   
+Paho Java Client is an MQTT client library written in Java for developing applications that runs on the Java Virtual Machine, JVM. Moreover, it can be used under Android through the Paho Android Service.  
+  
+[Read more]()  
+  
+## Applications  
+### EoT control mode java  
+  
+It connects the client with the broker using the Paho MQTT library through a network connection in order to send and receive small messages.  
+  
+[Read more]()  
+  
+
+  
+
 
 
 
