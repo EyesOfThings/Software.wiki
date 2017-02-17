@@ -235,7 +235,7 @@ This application is the proposed tiny MQTT broker implementation for EoT devices
 - TimeFunctions  
 - Camera  
   
-[Read more]()  
+[Read more](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application)  
   
 ## Unittests  
 ### crypto  
