@@ -36,6 +36,8 @@ In the Configuration panel there are options that allow the user to configure Wi
 - Connect the device with an existing AP.  
 - Reset the device AP settings to the default profile.  
   
+[[images/configurationPanel.png]]  
+  
 If the device's WiFi configuration is changed, the desktop application is restarted and the user needs to connect the computer to the new device AP or the same wireless network the device is connected to. Then, the client-broker connection should be established again.  
   
 In order to set the current time values in the EoT device it is possible to use the Date & Time settings provided in the desktop application. This allows the user to get the current time of the computer and set them in the device. In addition, it is possible to check the current time of the EoT device.  
