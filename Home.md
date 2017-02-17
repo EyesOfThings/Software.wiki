@@ -262,11 +262,5 @@ Paho Java Client is an MQTT client library written in Java for developing applic
   
 It connects the client with the broker using the Paho MQTT library through a network connection in order to send and receive small messages.  
   
-[Read more]()  
+[Read more](https://github.com/EyesOfThings/Software/wiki/EoT-control-mode-java)  
   
-
-  
-
-
-
-
