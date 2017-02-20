@@ -3,7 +3,7 @@
 1. [How to run them](https://github.com/EyesOfThings/Software/wiki/pulga#how-to-run-them)  
 1. [Tests implemented](https://github.com/EyesOfThings/Software/wiki/pulga#tests-implemented)  
 1. [Expected output of the tests](https://github.com/EyesOfThings/Software/wiki/pulga#expected-output-of-the-tests)  
-1. [Additional information]()  
+1. [Additional information](https://github.com/EyesOfThings/Software/wiki/pulga#additional-information)  
   
 # How to run them  
   
