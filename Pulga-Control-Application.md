@@ -8,6 +8,7 @@
 1. [API (MQTT Restricted Topics)](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#api-mqtt-restricted-topics)  
 1. [Limitations](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#limitations)  
 1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#dependencies)  
+1. [Additional information]()   
   
 # Introduction  
   
@@ -86,7 +87,11 @@ Some of the reserved topic must answer to the client if the operation has been p
 - FlashIO  
 - WifiFunctions  
 - TimeFunctions  
-- Camera  
+- Camera    
+  
+# Additional information  
+  
+- About [Pulga Control Application]()https://github.com/EyesOfThings/Software/wiki#pulga-control-application
   
 
 
