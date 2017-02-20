@@ -13,7 +13,7 @@
   
 Pulga, which means flea in Spanish, is the proposed tiny MQTT broker implementation for EoT devices. Its name derives from [Mosquitto](https://mosquitto.org/), which is a widely-used Open Source MQTT v3.1 message broker written by Roger Light. As opposed to Mosquitto, Pulga is a lightweight broker designed to be run in embedded systems. While Mosquitto requires at least 3MB RAM, Pulga has been tested using only 512KB and probably can still run using less memory.  
   
-[[]]  
+[[images/pulga.png]]  
   
 To develop Pulga it was necessary to start from the ground-up implementing only the minimal parts of the protocol. It uses the MQTTPacket library of the [Eclipse Paho MQTT C/C++ client library](http://www.eclipse.org/paho/) for embedded platforms. This library contains the lowest level C library which supplies simple serialization/deserialization routines depending on the type of message sent/received.  
   
