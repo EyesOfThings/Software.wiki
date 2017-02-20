@@ -6,6 +6,7 @@
    - [QoS levels](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#qos-levels)  
    - [Control mode](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#control-mode)  
 1. [API (MQTT Restricted Topics)](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#api-mqtt-restricted-topics)  
+1. [Screenshots of using the application]()
 1. [Limitations](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#limitations)  
 1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#dependencies)  
 1. [Additional information](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#additional-information)   
@@ -72,6 +73,10 @@ Pulga will be always resident in the device Flash. The application to run will b
 When a message is received by Pulga in one these topics, the behavior of the broker changes from a typical MQTT broker. The client must subscribe to each reserved topic before sending the first message. The unsubscribing is managed afterwards automatically by the broker after finishing the command, so it is not necessary for the client to send the unsubscribe command.  
 
 Some of the reserved topic must answer to the client if the operation has been performed correctly in the same reserved topic. In case that an error occurs, Pulga will send “-1” to the client. Otherwise, it will send “0”. The package described corresponds to a packet of information with a maximum size of 1024 bytes. This fact is because of the limitation imposed by the CC3100 WiFi device when receiving a message through sockets.
+  
+# Screenshots of using the application  
+  
+
   
 # Limitations  
   
