@@ -14,7 +14,7 @@ The steps for executing them are:
   
 # Tests implemented  
   
-1. ConnectToBrocker --> The client tests if it is able to connect to and disconnect from the broker. It also tests the connection of the client if it is already connected.  
+1. _ConnectToBrocker_ --> The client tests if it is able to connect to and disconnect from the broker. It also tests the connection of the client if it is already connected.  
 1. SubscribeUnsubscribe --> The client tests the subscription and unsubscription from a topic.  
 1. UploadFile --> The client tests the upload file feature.  
 1. DownloadFile --> The client tests the download file feature.  
