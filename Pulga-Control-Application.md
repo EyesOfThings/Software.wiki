@@ -1,13 +1,13 @@
 # Index  
   
-1. Introduction  
-   - Functionality 
-   - Additional functionality   
-   - QoS levels  
-   - Control mode  
-1. API (MQTT Restricted Topics)  
-1. Limitations  
-1. Dependencies  
+1. [Introduction](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#introduction)  
+   - [Functionality](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#functionality)  
+   - [Additional functionality](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#additional-functionality)   
+   - [QoS levels](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#qos-levels)  
+   - [Control mode](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#control-mode)  
+1. [API (MQTT Restricted Topics)](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#api-mqtt-restricted-topics)  
+1. [Limitations](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#limitations)  
+1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#dependencies)  
   
 # Introduction  
   
