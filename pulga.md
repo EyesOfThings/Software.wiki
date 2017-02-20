@@ -1,9 +1,9 @@
 # Index  
   
-1. How to run them  
-1. Tests implemented  
-1. Expected output of the tests  
-1. Additional information  
+1. [How to run them]()  
+1. [Tests implemented]()  
+1. [Expected output of the tests]()  
+1. [Additional information]()  
   
 # How to run them  
   
