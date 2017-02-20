@@ -71,3 +71,6 @@ Ran 13 tests in 18.286s
   
 # Additional information  
   
+- About [Pulga Control Application](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D3.1.pdf)    
+- About [Myriad 2 MQTT commands]()   
+  
