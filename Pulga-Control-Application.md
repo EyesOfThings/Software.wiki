@@ -6,7 +6,7 @@
    - [QoS levels](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#qos-levels)  
    - [Control mode](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#control-mode)  
 1. [API (MQTT Restricted Topics)](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#api-mqtt-restricted-topics)  
-1. [Screenshots of using the application]()
+1. [Screenshots of using the application](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#screenshots-of-using-the-application)
 1. [Limitations](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#limitations)  
 1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#dependencies)  
 1. [Additional information](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#additional-information)   
