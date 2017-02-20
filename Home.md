@@ -19,7 +19,7 @@
       - [ElfLoader](https://github.com/EyesOfThings/Software/wiki#elfloader)  
       - [FlashIO](https://github.com/EyesOfThings/Software/wiki#flashio)  
       - [WifiFunctions](https://github.com/EyesOfThings/Software/wiki#wififunctions)  
-      - [LEDs]()
+      - [LEDs](https://github.com/EyesOfThings/Software/wiki#leds)
   
    1. [Applications](https://github.com/EyesOfThings/Software/wiki#applications)  
       - [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
