@@ -282,7 +282,7 @@ This is an example application that connects and interacts with the EoT control 
 ## Unittests  
 ### pulga  
   
-This application runs several tests using the EoT control mode java application.  
+This application runs several tests using the Pulga Control Application.  
   
 # Documents    
 ## MQTT API   
