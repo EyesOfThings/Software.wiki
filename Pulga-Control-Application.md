@@ -8,7 +8,7 @@
 1. [API (MQTT Restricted Topics)](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#api-mqtt-restricted-topics)  
 1. [Limitations](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#limitations)  
 1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#dependencies)  
-1. [Additional information]()   
+1. [Additional information](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application#additional-information)   
   
 # Introduction  
   
@@ -91,6 +91,6 @@ Some of the reserved topic must answer to the client if the operation has been p
   
 # Additional information  
   
-- About [Pulga Control Application](https://github.com/EyesOfThings/Software/wiki#pulga-control-application)  
+- About [Pulga Control Application](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D3.1.pdf)  
 - About [Myriad 2 MQTT commands]()  
   
