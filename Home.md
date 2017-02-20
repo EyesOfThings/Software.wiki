@@ -284,6 +284,8 @@ This is an example application that connects and interacts with the EoT control 
   
 This application runs several tests using the Pulga Control Application.  
   
+[Read more](https://github.com/EyesOfThings/Software/wiki/pulga)   
+  
 # Documents    
 ## MQTT API   
   
