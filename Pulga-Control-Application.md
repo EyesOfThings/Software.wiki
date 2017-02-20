@@ -76,7 +76,23 @@ Some of the reserved topic must answer to the client if the operation has been p
   
 # Screenshots of using the application  
   
-
+The main screenshots of the application can be seen below:   
+  
+- Pulga starts  
+  
+[[images/pulga_starts.png]]  
+  
+- Topic subscription:  
+  
+[[images/pulga_topicSubscription.png]]
+  
+- Create Access Point:  
+  
+[[images/pulga_createAP.png]]  
+  
+- Update date of EoT device:  
+  
+[[images/pulga_updateEoTdevice.png]]  
   
 # Limitations  
   
