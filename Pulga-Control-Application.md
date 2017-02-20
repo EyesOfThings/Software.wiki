@@ -49,7 +49,47 @@ The current Quality of Service (QoS) implemented in Pulga is the QoS 1.
   
 ## Control mode  
   
-See you at Monday!  
+The control mode, which will be activated through a dip switch, will receive and respond to this control commands:  
+  
+- Establish wireless communication.  
+- Change from AP mode to Station Mode and connect to another existing AP.  
+- Upload and flash an application (a payload).  
+- Upload data to SD card in EoT.  
+- Run application (payload).  
+- Download data from SD card in EoT.  
+- Change network password.  
+- Remove network password.  
+- Request a camera snapshot.  
+- Update Myriad’s clock/time with the client’s clock/time (clock/time is strictly needed, for example to store timestamps on events).  
+  
+As a way to test communications, the interpreter will be on when in AP mode (and off when in station mode), and flashing upon receiving every command. The SD Card will be used to store application data (audio files, cascade classifier data...), configuration parameters, snapshots, application results, etc.  
+
+Pulga will be always resident in the device Flash. The application to run will be stored also in the Flash. If for some reason the payload does not work properly then the device will have to be booted in Control mode to flash another payload. If for some reason the module stops working then the device will have to be connected to a PC (with the JTAG cable) and Pulga will have to be reflashed.  
+  
+# API (MQTT Restricted Topics)  
+  
+When a message is received by Pulga in one these topics, the behavior of the broker changes from a typical MQTT broker. The client must subscribe to each reserved topic before sending the first message. The unsubscribing is managed afterwards automatically by the broker after finishing the command, so it is not necessary for the client to send the unsubscribe command.  
+
+Some of the reserved topic must answer to the client if the operation has been performed correctly in the same reserved topic. In case that an error occurs, Pulga will send “-1” to the client. Otherwise, it will send “0”. The package described corresponds to a packet of information with a maximum size of 1024 bytes. This fact is because of the limitation imposed by the CC3100 WiFi device when receiving a message through sockets.
+  
+# Limitations  
+  
+- There is a simple version of Pulga (only MQTT broker) which includes the possibility of sending a snapshot from the camera installed on the initial prototype of the EoT device board. This is not yet implemented in the last version until the NanEye camera is included in the board.  
+- The CC3100 has a limitation of receiving a maximum of 1472 bytes in a socket. Pulga splits every file/binary it needs to send. We selected a maximum chunk size of 1024 bytes, including at the end 6 bytes which will include the number of the package sent. This has been tested with files and pictures of 4MB at the moment.  
+- Memory problems: in custom.ldscript, the parameter _RAM_SIZE_LOS must be configured as the maximum size of a file expected to be received. It can be improved in future versions of Pulga by saving the file not at the end of reception, but when each part is received.  
+- Topic EOTUploadElf is not implemented because in the initial hardware prototype there are known conflicts between the SPI of the WiFi chip and the flash memory. Currently this topic works receiving the file and saving it in a folder called Flash in the SD card.  
+  
+# Dependencies  
+  
+- Crypto  
+- SDCardIO  
+- FlashIO  
+- WifiFunctions  
+- TimeFunctions  
+- Camera  
+  
+
+
   
 
 
