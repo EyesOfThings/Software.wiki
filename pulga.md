@@ -15,18 +15,18 @@ The steps for executing them are:
 # Tests implemented  
   
 1. _ConnectToBrocker_ --> The client tests if it is able to connect to and disconnect from the broker. It also tests the connection of the client if it is already connected.  
-1. SubscribeUnsubscribe --> The client tests the subscription and unsubscription from a topic.  
-1. UploadFile --> The client tests the upload file feature.  
-1. DownloadFile --> The client tests the download file feature.  
-1. UploadDownloadFileAreEqual --> The test compares the downloaded file with the uploaded file.  
-1. RequestSnapshot --> The client requests a snapshot from Pulga.  
-1. UpdateDate --> The client tests the update date functionality.  
-1. GetDate --> The client tests the get date functionality.  
-1. EOTMakeDirSD --> The test creates a dir “Test” in the SD card.  
-1. EOTListFilesSD --> The client obtains the complete list of files contained in the SD card.  
-1. EOTDeleteFileSD --> The test deletes the file uploaded previously to the SD card.  
-1. EOTDeleteDirSD --> The test deletes the dir “Test” from the SD card.  
-1. UploadElf --> The test uploads an Elf binary to the flash memory of the EoT device.  
+1. _SubscribeUnsubscribe_ --> The client tests the subscription and unsubscription from a topic.  
+1. _UploadFile _--> The client tests the upload file feature.  
+1. _DownloadFile _--> The client tests the download file feature.  
+1. _UploadDownloadFileAreEqual _--> The test compares the downloaded file with the uploaded file.  
+1. _RequestSnapshot _--> The client requests a snapshot from Pulga.  
+1. _UpdateDate _--> The client tests the update date functionality.  
+1. _GetDate _--> The client tests the get date functionality.  
+1. _EOTMakeDirSD _--> The test creates a dir “Test” in the SD card.  
+1. _EOTListFilesSD _--> The client obtains the complete list of files contained in the SD card.  
+1. _EOTDeleteFileSD _--> The test deletes the file uploaded previously to the SD card.  
+1. _EOTDeleteDirSD _--> The test deletes the dir “Test” from the SD card.  
+1. _UploadElf _--> The test uploads an Elf binary to the flash memory of the EoT device.  
   
 # Expected output of the tests  
   
