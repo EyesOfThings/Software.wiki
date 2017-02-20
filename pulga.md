@@ -32,27 +32,27 @@ The steps for executing them are:
   
 The expected output of the tests must be similar to:  
   
-test00ConnectToBroker (__main__.PulgaTests) ... Waiting for connection to reach NM_ACTIVE_CONNECTION_STATE_ACTIVATED state   ...  
+test00ConnectToBroker (\_\_main\_\_.PulgaTests) ... Waiting for connection to reach NM_ACTIVE_CONNECTION_STATE_ACTIVATED state   ...  
 Connection established!  
 ok  
-test01SubscribeUnsubscribe (__main__.PulgaTests) ... Check if unsubscription was successful  
+test01SubscribeUnsubscribe (\_\_main\_\_.PulgaTests) ... Check if unsubscription was successful  
 ok  
-test02UploadFile (__main__.PulgaTests) ... Uploading 000000 chunk  
+test02UploadFile (\_\_main\_\_.PulgaTests) ... Uploading 000000 chunk  
 Uploading 000001 chunk  
 ……  
 Uploading 000013 chunk  
 ok  
-test03DownloadFile (__main__.PulgaTests) ... Downloading chunk  
+test03DownloadFile (\_\_main\_\_.PulgaTests) ... Downloading chunk  
 Downloading chunk  
 ……  
 Downloading chunk  
 ok  
-test04UploadDownloadFileAreEqual (__main__.PulgaTests) ... ok  
-test05RequestSnapshot (__main__.PulgaTests) ... ok  
-test06UpdateDate (__main__.PulgaTests) ... ok  
-test07GetDate (__main__.PulgaTests) ... ok  
-test08EOTMakeDirSD (__main__.PulgaTests) ... ok  
-test09EOTListFilesSD (__main__.PulgaTests) ... OpenCVTests;0;Thu Dec 3 12:04:36 2015  
+test04UploadDownloadFileAreEqual (\_\_main\_\_.PulgaTests) ... ok  
+test05RequestSnapshot (\_\_main\_\_.PulgaTests) ... ok  
+test06UpdateDate (\_\_main\_\_.PulgaTests) ... ok  
+test07GetDate (\_\_main\_\_.PulgaTests) ... ok  
+test08EOTMakeDirSD (\_\_main\_\_.PulgaTests) ... ok  
+test09EOTListFilesSD (\_\_main\_\_.PulgaTests) ... OpenCVTests;0;Thu Dec 3 12:04:36 2015  
 Thu Dec 3 12:04:36 2015  
 Thu Dec 3 12:04:36 2015  
 test.py;1;Fri Jan 1 00:00:18 1988  
@@ -60,15 +60,14 @@ Fri Jan 1 00:00:18 1988
 Fri Jan 1 00:00:18 1988  
 ……  
 ok  
-test10EOTDeleteFileSD (__main__.PulgaTests) ... ok  
-test11EOTDeleteDirSD (__main__.PulgaTests) ... ok  
-test12UploadElf (__main__.PulgaTests) ... Uploading 000000 chunk  
+test10EOTDeleteFileSD (\_\_main\_\_.PulgaTests) ... ok  
+test11EOTDeleteDirSD (\_\_main\_\_.PulgaTests) ... ok  
+test12UploadElf (\_\_main\_\_.PulgaTests) ... Uploading 000000 chunk  
 Uploading 000001 chunk  
 ……  
 Uploading 000013 chunk  
 ok  
-======================================================================  
-Ran 13 tests in 18.286s  
+-----------------------------------------------  Ran 13 tests in 18.286s     
   
 # Additional information  
   
