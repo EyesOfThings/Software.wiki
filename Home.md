@@ -290,3 +290,5 @@ This application runs several tests using the Pulga Control Application.
   
 This document shows useful information about MQTT commands.  
   
+[Read more]()
+  
