@@ -12,19 +12,19 @@ This library provides access to user input through push buttons and DIP switches
   
 [[]]  
   
-1. Limitations   
+# Limitations   
   
 No limitations.
   
-1. Dependencies  
+# Dependencies  
   
 No external dependencies.
   
-1. Licensing  
+# Licensing  
   
 This code is released under the MIT License.  
   
-1. Additional information  
+# Additional information  
   
 - About [input buttons/dip switches](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D3.3.pdf)  
   
