@@ -91,18 +91,6 @@ Some of the reserved topic must answer to the client if the operation has been p
   
 # Additional information  
   
-- About [Pulga Control Application]()https://github.com/EyesOfThings/Software/wiki#pulga-control-application
+- About [Pulga Control Application](https://github.com/EyesOfThings/Software/wiki#pulga-control-application)  
+- About [Myriad 2 MQTT commands]()  
   
-
-
-  
-
-
-
-
-
-
-  
-  
-
-
