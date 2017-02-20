@@ -1,8 +1,8 @@
 # Index  
   
-1. [How to run them]()  
-1. [Tests implemented]()  
-1. [Expected output of the tests]()  
+1. [How to run them](https://github.com/EyesOfThings/Software/wiki/pulga#how-to-run-them)  
+1. [Tests implemented](https://github.com/EyesOfThings/Software/wiki/pulga#tests-implemented)  
+1. [Expected output of the tests](https://github.com/EyesOfThings/Software/wiki/pulga#expected-output-of-the-tests)  
 1. [Additional information]()  
   
 # How to run them  
@@ -68,4 +68,6 @@ Uploading 000013 chunk
 ok  
 ======================================================================  
 Ran 13 tests in 18.286s  
+  
+# Additional information  
   
