@@ -227,13 +227,7 @@ This application runs several examples using the WiFi library.
   
 ### Pulga Control Application  
   
-This application is the proposed tiny MQTT broker implementation for EoT devices. It runs several examples using the following libraries:  
-- Crypto  
-- SDCardIO  
-- FlashIO  
-- WifiFunctions  
-- TimeFunctions  
-- Camera  
+This application is the proposed tiny MQTT broker implementation for EoT devices.
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application)  
   
