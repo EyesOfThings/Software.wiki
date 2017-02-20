@@ -184,7 +184,7 @@ WiFiFunctions library provides common wifi functions such as handling WLAN event
   
 LEDs library provides functionality to check the status of the DIP switches and user push-buttons in the board. It also provides functions to turn the two user LEDs on/off.  
   
-[Read more]()  
+[Read more](http://www.stephenvilletheatrefestival.com/wp-content/uploads/2015/07/workinp.jpg)  
   
 ## Applications  
 ### OpenCV Examples  
