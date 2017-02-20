@@ -10,7 +10,7 @@
   
 This library provides access to user input through push buttons and DIP switches as well as control of user LEDs. Using this module, an application can get minimal user input or signal application specific status. Furthermore, it enables using the DIP switch to decide whether to boot into the control mode or into the installed user app. The interface is fully documented through doxygen comments.  
   
-[[]]  
+[[images/leds.png]]  
   
 # Limitations   
   
