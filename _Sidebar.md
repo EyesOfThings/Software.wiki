@@ -18,6 +18,7 @@
   * [[libccv Examples]]  
   * [[Quirc Examples]]  
   * [[WiFi Examples]]  
+  * [[Pulga Control Application]]  
 
 * Unittests  
 
