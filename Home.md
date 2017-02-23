@@ -19,7 +19,6 @@
       - [ElfLoader](https://github.com/EyesOfThings/Software/wiki#elfloader)  
       - [FlashIO](https://github.com/EyesOfThings/Software/wiki#flashio)  
       - [WifiFunctions](https://github.com/EyesOfThings/Software/wiki#wififunctions)  
-      - [LEDs](https://github.com/EyesOfThings/Software/wiki#leds)
   
    1. [Applications](https://github.com/EyesOfThings/Software/wiki#applications)  
       - [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
@@ -30,10 +29,7 @@
       - [HistogramMatching Example](https://github.com/EyesOfThings/Software/wiki#histogrammatching-example)  
       - [Controller Example](https://github.com/EyesOfThings/Software/wiki#controller-example)    
       - [WiFi Examples](https://github.com/EyesOfThings/Software/wiki#wifi-examples)  
-      - [Pulga Control Application](https://github.com/EyesOfThings/Software/wiki#pulga-control-application)  
-      - [Bootloader]()  
-      - [Bootloader RTEMS]()  
-      - [LEDs Example]()  
+      - [Pulga Control Application](https://github.com/EyesOfThings/Software/wiki#pulga-control-application)   
    
    1. [Unittests](https://github.com/EyesOfThings/Software/wiki#unittests)  
       - [crypto](https://github.com/EyesOfThings/Software/wiki#crypto-1)  
@@ -179,12 +175,6 @@ FlashIO library provides functions for read/write file access from/to the EoT Fl
 WiFiFunctions library provides common wifi functions such as handling WLAN events, generating an Access Point or changing the operation mode of the device.  
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/WifiFunctions)  
-  
-### LEDs  
-  
-LEDs library provides functionality to check the status of the DIP switches and user push-buttons in the board. It also provides functions to turn the two user LEDs on/off.  
-  
-[Read more](http://www.stephenvilletheatrefestival.com/wp-content/uploads/2015/07/workinp.jpg)  
   
 ## Applications  
 ### OpenCV Examples  
