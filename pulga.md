@@ -72,5 +72,5 @@ ok
 # Additional information  
   
 - About [Pulga Control Application](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D3.1.pdf)    
-- About [Myriad 2 MQTT commands]()   
+- About [Myriad 2 MQTT commands](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/doc/MQTT_API.md)   
   
