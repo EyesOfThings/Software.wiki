@@ -60,10 +60,10 @@
    
    1. [MQTT API](https://github.com/EyesOfThings/Software/wiki#mqtt-api)  
   
-1. [Android]()  
+1. [Android](https://github.com/EyesOfThings/Software/wiki#android)  
   
-   1. [Applications]()  
-      - [Control Application]()  
+   1. [Applications](https://github.com/EyesOfThings/Software/wiki#applications-2)  
+      - [Control Application](https://github.com/EyesOfThings/Software/wiki#control-application)  
       - [Google Play Skeleton Application]()  
   
 # Overview  
