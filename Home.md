@@ -257,6 +257,10 @@ This application runs several commands using MicroPython port for Myriad 2.
   
 [Read more](insert link)  
   
+### JsonParser Example  
+  
+This application runs an example using the JsonParser library.  
+  
 ## Unittests  
 ### crypto  
   
