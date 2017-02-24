@@ -36,7 +36,7 @@ be connected to the Pulga broker using the correct IP address and port. After th
   
 [[images/controlApp1.png]]  
   
-In the WiFi panel there are options that allow the user to configure WiFi. The EoT device WiFi configuration includes options to:  
+In the **WiFi panel** there are options that allow the user to configure WiFi. The EoT device WiFi configuration includes options to:  
   
 - Create an AP with new parameters.  
 - Connect the device with an existing AP.  
@@ -46,16 +46,16 @@ In the WiFi panel there are options that allow the user to configure WiFi. The E
   
 If the device's WiFi configuration is changed, the user needs to connect the mobile device to the new AP or the same wireless network the EoT device is connected to. Then, the client-broker connection is re-established.   
   
-In order to set the current time values in the EoT device it is possible to use the Date & Time settings provided in the Android application. This allows the user to get the current time and date of the mobile device and set them in the EoT device. In addition, it is possible to check the current time of the EoT device.  
+In order to set the current time values in the EoT device it is possible to use the **Date & Time** settings provided in the Android application. This allows the user to get the current time and date of the mobile device and set them in the EoT device. In addition, it is possible to check the current time of the EoT device.  
   
-In the App panel the user can upload an EoT application to the EoT device. The process consists of two steps:  
+In the **App panel** the user can upload an EoT application to the EoT device. The process consists of two steps:  
   
 1. User selects an EoT application.  
 1. User hits the “upload application” button to initiate the upload process.  
   
 [[images/controlApp3.png]]  
   
-Finally, the SD card management options are divided into three parts:  
+Finally, the **SD card** management options are divided into three parts:  
   
 - The first part shows the directory tree of the SD card.  
 - Files can be downloaded from SD card to the mobile device in the second tab.  
@@ -65,7 +65,7 @@ Finally, the SD card management options are divided into three parts:
   
 Note that when the EoT device is in AP mode (by default) only one client can be connected to it. This is considered a desirable feature in terms of security.  
   
-In the camera panel the user can request a snapshot from the EoT device’s camera.  
+In the **camera panel** the user can request a snapshot from the EoT device’s camera.  
   
 
 
