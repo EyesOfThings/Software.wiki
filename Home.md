@@ -51,7 +51,7 @@
    
    1. [Applications](https://github.com/EyesOfThings/Software/wiki#applications-1)  
       - [EoT control mode java](https://github.com/EyesOfThings/Software/wiki#eot-control-mode-java)  
-      - [EoT python desktop]()   
+      - [EoT python desktop](https://github.com/EyesOfThings/Software/wiki#eot-python-desktop)   
   
    1. [Unittests](https://github.com/EyesOfThings/Software/wiki#unittests-1)  
       - [pulga](https://github.com/EyesOfThings/Software/wiki#pulga)  
@@ -241,6 +241,12 @@ This application is the proposed tiny MQTT broker implementation for EoT devices
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/Pulga-Control-Application)  
   
+### MicroPython  
+  
+This application implements a MicroPython interpreter using the [MQTT_API](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/doc/MQTT_API.md) on myriad site.  
+  
+[Read more]()  
+  
 ## Unittests  
 ### crypto  
   
@@ -291,7 +297,7 @@ This is an example application that connects and interacts with the EoT control 
   
 ### EoT python desktop  
   
-This application runs several examples using Python.  
+This application runs several examples using MicroPython application.  
   
 [Read more](insert link)  
   
