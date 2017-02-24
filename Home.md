@@ -289,6 +289,12 @@ This is an example application that connects and interacts with the EoT control 
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/EoT-control-mode-java)  
   
+### EoT python desktop  
+  
+This application runs several examples using Python.  
+  
+[Read more](insert link)  
+  
 ## Unittests  
 ### pulga  
   
