@@ -303,3 +303,11 @@ This document shows useful information about MQTT commands.
   
 [Read more](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/doc/MQTT_API.md)  
   
+# Android  
+## Applications  
+### Control Application  
+  
+This is an example application that connects and interacts with the EoT control mode (pulga_control_app). It provides a way to use the basic device access and configuration functionalities available in that mode. Communication is done through a specific API used via MQTT messages.  
+  
+[Read more]()    
+  
