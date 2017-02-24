@@ -31,10 +31,10 @@ The “MQTT_Client” class manages the Paho client and provides all the functio
   
 The application is divided into seven panels: Login, MQTT Client, WiFi, Time & Date, App, SD Card and Camera. 
   
-[[images/controlApp1.png]]  
-  
 Before connecting the EoT Control Mode Android application to the EoT device the mobile device should be connected to the EoT device AP. Once the mobile device is connected to the EoT device AP, the MQTT client can
 be connected to the Pulga broker using the correct IP address and port. After that, it is possible to use the application as a common MQTT client, performing topic subscriptions and publishing messages to topics.  
+  
+[[images/controlApp1.png]]  
   
 In the WiFi panel there are options that allow the user to configure WiFi. The EoT device WiFi configuration includes options to:  
   
