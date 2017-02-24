@@ -9,7 +9,7 @@
   
 # Introduction  
   
-This application is the counterpart of Pulga for mobile devices running Android. An MQTT [1][2] client can act as a publisher, a subscriber or both. Due to the small resources needed by the MQTT protocol, an MQTT client may run in any device from a micro controller up to a server. Basically any device that has a TCP/IP stack can use MQTT over it through:  
+This application is the counterpart of Pulga for mobile devices running Android. An MQTT client can act as a publisher, a subscriber or both. Due to the small resources needed by the MQTT protocol, an MQTT client may run in any device from a micro controller up to a server. Basically any device that has a TCP/IP stack can use MQTT over it through:  
   
 - A plain TCP socket  
 - A secure SSL/TLS socket  
