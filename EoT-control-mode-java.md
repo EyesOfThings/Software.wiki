@@ -65,5 +65,6 @@ In order to configure an IDE for help with the development and compiling process
 Additional information can be checked in following links:
 
 - [MQTT client application developed in Java (JAVA API)](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D3.1.pdf)  
-- [Paho](https://github.com/EyesOfThings/Software/wiki#paho)
+- [Paho](https://github.com/EyesOfThings/Software/wiki#paho)  
+- [Pulga control application](https://github.com/EyesOfThings/Software/wiki#pulga-control-application)  
   
