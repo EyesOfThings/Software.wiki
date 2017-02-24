@@ -94,7 +94,7 @@ libccv is a minimalist open-source computer vision library for embedded devices.
   
 ### Quirc  
 
-Quirc is a library for extracting and decoding QR codes from images. It is fast enough to be used with real time video. 
+Quirc is a library for extracting and the MicroPython library.  decoding QR codes from images. It is fast enough to be used with real time video. 
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/Quirc)    
   
@@ -247,6 +247,12 @@ This application implements a MicroPython interpreter using the [MQTT_API](https
   
 [Read more]()  
   
+### MicroPython Examples  
+  
+This application runs several commands using MicroPython port for Myriad 2.  
+  
+[Read more]()  
+  
 ## Unittests  
 ### crypto  
   
@@ -322,4 +328,6 @@ This document shows useful information about MQTT commands.
 This is an example application that connects and interacts with the EoT control mode (pulga_control_app). It provides a way to use the basic device access and configuration functionalities available in that mode. Communication is done through a specific API used via MQTT messages.  
   
 [Read more]()    
+  
+### Google Play Skeleton Application  
   
