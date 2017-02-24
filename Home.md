@@ -19,7 +19,7 @@
       - [ElfLoader](https://github.com/EyesOfThings/Software/wiki#elfloader)  
       - [FlashIO](https://github.com/EyesOfThings/Software/wiki#flashio)  
       - [WifiFunctions](https://github.com/EyesOfThings/Software/wiki#wififunctions)  
-      - [JsonParser]()  
+      - [JsonParser](https://github.com/EyesOfThings/Software/wiki#jsonparser)  
   
    1. [Applications](https://github.com/EyesOfThings/Software/wiki#applications)  
       - [OpenCV Examples](https://github.com/EyesOfThings/Software/wiki#opencv-examples)   
@@ -33,7 +33,7 @@
       - [Pulga Control Application](https://github.com/EyesOfThings/Software/wiki#pulga-control-application)   
       - [MicroPython](https://github.com/EyesOfThings/Software/wiki#micropython)  
       - [MicroPython Examples](https://github.com/EyesOfThings/Software/wiki#micropython-examples)  
-      - [JsonParser Example]()  
+      - [JsonParser Example](https://github.com/EyesOfThings/Software/wiki#jsonparser-example)  
    
    1. [Unittests](https://github.com/EyesOfThings/Software/wiki#unittests)  
       - [crypto](https://github.com/EyesOfThings/Software/wiki#crypto-1)  
