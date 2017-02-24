@@ -31,8 +31,8 @@
       - [Controller Example](https://github.com/EyesOfThings/Software/wiki#controller-example)    
       - [WiFi Examples](https://github.com/EyesOfThings/Software/wiki#wifi-examples)  
       - [Pulga Control Application](https://github.com/EyesOfThings/Software/wiki#pulga-control-application)   
-      - [MicroPython]()  
-      - [MicroPython Examples]()  
+      - [MicroPython](https://github.com/EyesOfThings/Software/wiki#micropython)  
+      - [MicroPython Examples](https://github.com/EyesOfThings/Software/wiki#micropython-examples)  
       - [JsonParser Example]()  
    
    1. [Unittests](https://github.com/EyesOfThings/Software/wiki#unittests)  
@@ -64,7 +64,7 @@
   
    1. [Applications](https://github.com/EyesOfThings/Software/wiki#applications-2)  
       - [Control Application](https://github.com/EyesOfThings/Software/wiki#control-application)  
-      - [Google Play Skeleton Application]()  
+      - [Google Play Skeleton Application](https://github.com/EyesOfThings/Software/wiki#google-play-skeleton-application)  
   
 # Overview  
   
@@ -94,7 +94,7 @@ libccv is a minimalist open-source computer vision library for embedded devices.
   
 ### Quirc  
 
-Quirc is a library for extracting and the MicroPython library.  decoding QR codes from images. It is fast enough to be used with real time video. 
+Quirc is a library for extracting and decoding QR codes from images. It is fast enough to be used with real time video. 
   
 [Read more](https://github.com/EyesOfThings/Software/wiki/Quirc)    
   
@@ -245,13 +245,13 @@ This application is the proposed tiny MQTT broker implementation for EoT devices
   
 This application implements a MicroPython interpreter using the [MQTT_API](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/doc/MQTT_API.md) on myriad site.  
   
-[Read more]()  
+[Read more](https://github.com/EyesOfThings/Software/wiki/MicroPython)  
   
 ### MicroPython Examples  
   
 This application runs several commands using MicroPython port for Myriad 2.  
   
-[Read more]()  
+[Read more](insert link)  
   
 ## Unittests  
 ### crypto  
