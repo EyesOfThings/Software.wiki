@@ -81,7 +81,7 @@ Two functionalities are implemented in the described EoT configuration and contr
   
 # Additional information  
   
-- [EoT Configuration and control app for Android]()  
-- [Paho]()    
+- [EoT Configuration and control app for Android](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D3.2.pdf)  
+- [Paho](https://github.com/EyesOfThings/Software/wiki#paho)    
 - [Pulga control application](https://github.com/EyesOfThings/Software/wiki#pulga-control-application)  
   
