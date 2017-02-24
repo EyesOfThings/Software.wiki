@@ -1,9 +1,9 @@
 # Index  
   
-1. Introduction  
-1. Dependencies  
-1. Demo videos  
-1. Additional information  
+1. [Introduction](https://github.com/EyesOfThings/Software/wiki/MicroPython#introduction)  
+1. [Dependencies](https://github.com/EyesOfThings/Software/wiki/MicroPython#dependencies)  
+1. [Demo videos](https://github.com/EyesOfThings/Software/wiki/MicroPython#demo-videos)  
+1. [Additional information](https://github.com/EyesOfThings/Software/wiki/MicroPython#additional-information)  
   
 # Introduction  
   
