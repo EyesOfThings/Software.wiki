@@ -327,7 +327,13 @@ This document shows useful information about MQTT commands.
   
 This is an example application that connects and interacts with the EoT control mode (pulga_control_app). It provides a way to use the basic device access and configuration functionalities available in that mode. Communication is done through a specific API used via MQTT messages.  
   
-[Read more]()    
+[Read more](insert link)    
   
 ### Google Play Skeleton Application  
+  
+This is an example application that upload a executable file to the Myriad 2. It uses Pulga.  
+  
+[Read more]()  
+  
+  
   
