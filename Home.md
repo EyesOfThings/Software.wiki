@@ -255,7 +255,7 @@ This application implements a MicroPython interpreter using the [MQTT_API](https
   
 This application runs several commands using MicroPython port for Myriad 2.  
   
-[Read more](insert link)  
+[Read more](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/apps/microPython_test/Readme.md)  
   
 ### JsonParser Example  
   
@@ -313,7 +313,7 @@ This is an example application that connects and interacts with the EoT control 
   
 This application runs several examples using MicroPython application.  
   
-[Read more](insert link)  
+[Read more](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/desktop/apps/EoT_Python_Desktop/readme)  
   
 ## Unittests  
 ### pulga  
@@ -335,13 +335,13 @@ This document shows useful information about MQTT commands.
   
 This is an example application that connects and interacts with the EoT control mode (pulga_control_app). It provides a way to use the basic device access and configuration functionalities available in that mode. Communication is done through a specific API used via MQTT messages.  
   
-[Read more](insert link)    
+[Read more](https://github.com/EyesOfThings/Software/wiki/Control-Application)    
   
 ### Google Play Skeleton Application  
   
 This is an example application that upload a executable file to the Myriad 2. It uses Pulga.  
   
-[Read more]()  
+[Read more](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/android/apps/GooglePlaySkeletonApp/README.md)  
   
   
   
