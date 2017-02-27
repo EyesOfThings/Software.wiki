@@ -31,6 +31,6 @@ The MicroPython interpreter uses the [MQTT_API](https://github.com/EyesOfThings/
   
 # Additional information  
   
-- About [MicroPython's readme]()  
+- About [MicroPython's readme](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/myriad/apps/MicroPython/README.md)  
 - About [Install and use Python in test_pulga](http://eyesofthings.eu/wp-content/uploads/deliverables/EoT_D3.1.pdf)  
   
