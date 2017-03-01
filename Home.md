@@ -341,7 +341,5 @@ This is an example application that connects and interacts with the EoT control 
   
 This is an example application that uploads a executable file to the Myriad 2. It uses Pulga.  
   
-[Read more](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/android/apps/GooglePlaySkeletonApp/README.md)  
-  
-  
+[Read more](https://play.google.com/store/apps/details?id=eu.eyesofthings.googleplayskeletonapp.full)  
   
