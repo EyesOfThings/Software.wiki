@@ -189,7 +189,7 @@ WiFiFunctions library provides common wifi functions such as handling WLAN event
   
 ### JsonParser  
   
-JsonParser library provides structures for JSON parsing using only fixed-extent memory. This implementation is based on MircoJSON 1.3, which can be found unmodified [here](http://www.catb.org/esr/microjson/).  
+JsonParser library provides structures for JSON parsing using only fixed-extent memory. This implementation is based on MicroJSON 1.3, which can be found unmodified [here](http://www.catb.org/esr/microjson/).  
   
 ## Applications  
 ### OpenCV Examples  
