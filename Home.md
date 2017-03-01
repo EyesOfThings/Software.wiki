@@ -339,7 +339,7 @@ This is an example application that connects and interacts with the EoT control 
   
 ### Google Play Skeleton Application  
   
-This is an example application that uploads a executable file to the Myriad 2. It uses Pulga.  
+This is an example application that uploads an executable file to the Myriad 2. It uses Pulga.  
   
 [Read more](https://play.google.com/store/apps/details?id=eu.eyesofthings.googleplayskeletonapp.full)  
   
