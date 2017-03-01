@@ -313,7 +313,7 @@ This is an example application that connects and interacts with the EoT control 
   
 This application runs several examples using MicroPython application and EoT control mode java application.  
   
-[Read more](https://github.com/EyesOfThings/Software/blob/master/Platform%20Software/desktop/apps/EoT_Python_Desktop/readme)  
+[Read more](https://github.com/EyesOfThings/Software/wiki/MicroPython)  
   
 ## Unittests  
 ### pulga  
